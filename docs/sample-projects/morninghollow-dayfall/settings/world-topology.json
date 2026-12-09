@@ -1,0 +1,8 @@
+{
+  "format": "AbyssalPeriodicWorldTopology",
+  "formatVersion": 2,
+  "enabled": true,
+  "arenaCubeSize": 250,
+  "wrappedWorldArenaScalePercent": 300,
+  "maximumSubdivisionDepth": 16
+}

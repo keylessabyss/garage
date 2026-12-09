@@ -1,0 +1,917 @@
+{
+  "assetId": "Fragment.Stargate_A",
+  "displayName": "Stargate_Apex",
+  "description": "Project Fragment assembly authored in Wings Assembler.",
+  "tags": [
+    "Fragment",
+    "Project"
+  ],
+  "behaviorSource": "Authored",
+  "behaviorProfiles": [
+    {
+      "profileId": "None",
+      "displayName": "None",
+      "componentDefinitions": []
+    },
+    {
+      "profileId": "Player",
+      "displayName": "Player",
+      "componentDefinitions": []
+    },
+    {
+      "profileId": "AI",
+      "displayName": "AI",
+      "componentDefinitions": []
+    }
+  ],
+  "assemblyNodes": [
+    {
+      "nodeId": "Root",
+      "type": "Root",
+      "name": "Stargate_Apex",
+      "parentNodeId": null,
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "componentDefinitions": [
+        {
+          "type": "Tag",
+          "componentId": "Legacy:assemblyNodes_0_componentDefinitions:0",
+          "enabled": true,
+          "tags": [
+            "Structure",
+            "Production",
+            "Stargate"
+          ]
+        },
+        {
+          "type": "Resource",
+          "componentId": "Legacy:assemblyNodes_0_componentDefinitions:1",
+          "enabled": true,
+          "resourceId": "Health",
+          "maximum": 1000,
+          "startingValue": 1000
+        },
+        {
+          "type": "HitBox",
+          "componentId": "HitBox:f89199bc-7d5a-4f87-a21a-778feafe3bf7",
+          "enabled": true,
+          "visible": false,
+          "hiddenInGame": true
+        },
+        {
+          "type": "K9KVoxelWorld",
+          "componentId": "K9KVoxelWorld:8c866fce-ecb8-434f-bcab-6cc47235f8c5",
+          "enabled": true,
+          "voxelWorldAssetId": "VoxelWorld.Legacy.52a3b62e"
+        },
+        {
+          "type": "CommanderControl",
+          "componentId": "CommanderControl:6dbd687c-f905-4d6a-9e7f-729404665c64",
+          "enabled": true,
+          "autoOnAtStart": true,
+          "pilotRoleId": "Pilot.Agent01",
+          "allowPatrolTowerAB": true,
+          "allowRespondToBattleReports": true,
+          "allowBuildFormation": true,
+          "crewWaveIntervalSeconds": 120,
+          "formationBuildDecisionIntervalSeconds": 6,
+          "formationPurchaseBaseCost": 0,
+          "formationPurchaseCostIncrease": 0,
+          "formationSlots": [
+            {
+              "slotKey": "1A",
+              "anchorNodeId": "FormationAnchor1A"
+            },
+            {
+              "slotKey": "2A",
+              "anchorNodeId": "FormationAnchor2A"
+            },
+            {
+              "slotKey": "3A",
+              "anchorNodeId": "FormationAnchor3A"
+            },
+            {
+              "slotKey": "4A",
+              "anchorNodeId": "FormationAnchor4A"
+            },
+            {
+              "slotKey": "5A",
+              "anchorNodeId": "FormationAnchor5A"
+            },
+            {
+              "slotKey": "1B",
+              "anchorNodeId": "FormationAnchor1B"
+            },
+            {
+              "slotKey": "2B",
+              "anchorNodeId": "FormationAnchor2B"
+            },
+            {
+              "slotKey": "3B",
+              "anchorNodeId": "FormationAnchor3B"
+            },
+            {
+              "slotKey": "4B",
+              "anchorNodeId": "FormationAnchor4B"
+            },
+            {
+              "slotKey": "5B",
+              "anchorNodeId": "FormationAnchor5B"
+            },
+            {
+              "slotKey": "1C",
+              "anchorNodeId": "FormationAnchor1C"
+            },
+            {
+              "slotKey": "2C",
+              "anchorNodeId": "FormationAnchor2C"
+            },
+            {
+              "slotKey": "3C",
+              "anchorNodeId": "FormationAnchor3C"
+            },
+            {
+              "slotKey": "4C",
+              "anchorNodeId": "FormationAnchor4C"
+            },
+            {
+              "slotKey": "5C",
+              "anchorNodeId": "FormationAnchor5C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "EmptyNode1",
+      "type": "Empty",
+      "name": "Primary Spawn",
+      "parentNodeId": "Root",
+      "localPosition": [
+        40,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "componentDefinitions": [
+        {
+          "type": "Spawn",
+          "componentId": "Legacy:assemblyNodes_1_componentDefinitions:0",
+          "enabled": true,
+          "offsetMin": [
+            -1,
+            -3,
+            -3
+          ],
+          "offsetMax": [
+            1,
+            3,
+            3
+          ]
+        }
+      ],
+      "referenceKey": "spawn.primary"
+    },
+    {
+      "nodeId": "MeshDataRoot3",
+      "type": "MeshDataRoot",
+      "name": "Stargate A Building",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.stargate_a_building",
+      "meshMaterialBindings": [
+        {
+          "meshId": "stargate_a_color",
+          "materialAssetId": "Material.M_dynamic_color",
+          "smoothingGroupMask": 0
+        },
+        {
+          "meshId": "stargate_a_boltz",
+          "materialAssetId": "Material.M_metal_bronze",
+          "smoothingGroupMask": 0
+        },
+        {
+          "meshId": "stargate_a_emissive",
+          "materialAssetId": "Material.M_dynamic_accent",
+          "smoothingGroupMask": 0
+        },
+        {
+          "meshId": "stargate_a_base",
+          "materialAssetId": "Material.M_Metal_Gray",
+          "smoothingGroupMask": 0
+        }
+      ],
+      "uvwProjection": null,
+      "automaticUVGeneration": true
+    },
+    {
+      "nodeId": "MeshNode4",
+      "type": "Mesh",
+      "name": "stargate_a_color",
+      "parentNodeId": "MeshDataRoot3",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.stargate_a_building",
+      "meshId": "stargate_a_color",
+      "materialAssetId": "Material.M_dynamic_color",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "MeshNode5",
+      "type": "Mesh",
+      "name": "stargate_a_boltz",
+      "parentNodeId": "MeshDataRoot3",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.stargate_a_building",
+      "meshId": "stargate_a_boltz",
+      "materialAssetId": "Material.M_metal_bronze",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "MeshNode6",
+      "type": "Mesh",
+      "name": "stargate_a_emissive",
+      "parentNodeId": "MeshDataRoot3",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.stargate_a_building",
+      "meshId": "stargate_a_emissive",
+      "materialAssetId": "Material.M_dynamic_accent",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "MeshNode7",
+      "type": "Mesh",
+      "name": "stargate_a_base",
+      "parentNodeId": "MeshDataRoot3",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.stargate_a_building",
+      "meshId": "stargate_a_base",
+      "materialAssetId": "Material.M_Metal_Gray",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "EmptyNode2",
+      "type": "Empty",
+      "name": "Player Spawn",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -12.739381790161133,
+        0,
+        2.5751471519470215
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "componentDefinitions": [
+        {
+          "type": "PlayerStart",
+          "componentId": "Legacy:assemblyNodes_7_componentDefinitions:0",
+          "enabled": true,
+          "offsetMin": [
+            0,
+            0,
+            0
+          ],
+          "offsetMax": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor1A",
+      "type": "Empty",
+      "name": "Formation Slot 1A",
+      "parentNodeId": "Root",
+      "localPosition": [
+        11,
+        -20,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor2A",
+      "type": "Empty",
+      "name": "Formation Slot 2A",
+      "parentNodeId": "Root",
+      "localPosition": [
+        11,
+        -10,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor3A",
+      "type": "Empty",
+      "name": "Formation Slot 3A",
+      "parentNodeId": "Root",
+      "localPosition": [
+        8,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor4A",
+      "type": "Empty",
+      "name": "Formation Slot 4A",
+      "parentNodeId": "Root",
+      "localPosition": [
+        11,
+        10,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor5A",
+      "type": "Empty",
+      "name": "Formation Slot 5A",
+      "parentNodeId": "Root",
+      "localPosition": [
+        11,
+        20,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor1B",
+      "type": "Empty",
+      "name": "Formation Slot 1B",
+      "parentNodeId": "Root",
+      "localPosition": [
+        20,
+        -15,
+        5
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor2B",
+      "type": "Empty",
+      "name": "Formation Slot 2B",
+      "parentNodeId": "Root",
+      "localPosition": [
+        20,
+        -6,
+        5
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor3B",
+      "type": "Empty",
+      "name": "Formation Slot 3B",
+      "parentNodeId": "Root",
+      "localPosition": [
+        17,
+        0,
+        5
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor4B",
+      "type": "Empty",
+      "name": "Formation Slot 4B",
+      "parentNodeId": "Root",
+      "localPosition": [
+        20,
+        6,
+        5
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor5B",
+      "type": "Empty",
+      "name": "Formation Slot 5B",
+      "parentNodeId": "Root",
+      "localPosition": [
+        20,
+        15,
+        5
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor1C",
+      "type": "Empty",
+      "name": "Formation Slot 1C",
+      "parentNodeId": "Root",
+      "localPosition": [
+        30,
+        -18,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor2C",
+      "type": "Empty",
+      "name": "Formation Slot 2C",
+      "parentNodeId": "Root",
+      "localPosition": [
+        28,
+        -9,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor3C",
+      "type": "Empty",
+      "name": "Formation Slot 3C",
+      "parentNodeId": "Root",
+      "localPosition": [
+        28,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor4C",
+      "type": "Empty",
+      "name": "Formation Slot 4C",
+      "parentNodeId": "Root",
+      "localPosition": [
+        28,
+        9,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "FormationAnchor5C",
+      "type": "Empty",
+      "name": "Formation Slot 5C",
+      "parentNodeId": "Root",
+      "localPosition": [
+        30,
+        18,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "nodeId": "SpatialNode1",
+      "type": "SpatialNode",
+      "name": "Spatial Node",
+      "parentNodeId": "Root",
+      "localPosition": [
+        5.1506242752075195,
+        0,
+        16.472000122070312
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "spatialComponents": [
+        {
+          "componentId": "WorldUI:26b2a8a0-75f7-412e-82ba-334d217d0275",
+          "type": "WorldUI",
+          "data": {
+            "enabled": true,
+            "uiAssetId": "UI.UI1788447186068",
+            "physicalSize": [
+              60,
+              30
+            ],
+            "maxDistance": 50,
+            "depthTested": true,
+            "facingAxes": 4,
+            "presentationPivot": {
+              "enabled": true,
+              "localPosition": [
+                0,
+                0,
+                16.472000122070312
+              ],
+              "facingAxes": 4
+            },
+            "driverBindings": [
+              {
+                "slotId": "Background_1",
+                "source": {
+                  "scope": "Root",
+                  "componentId": "Legacy:assemblyNodes_0_componentDefinitions:1",
+                  "property": "Current"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "componentDefinitions": [
+    {
+      "type": "Tag",
+      "componentId": "Legacy:assemblyNodes_0_componentDefinitions:0",
+      "enabled": true,
+      "tags": [
+        "Structure",
+        "Production",
+        "Stargate"
+      ]
+    },
+    {
+      "type": "Resource",
+      "componentId": "Legacy:assemblyNodes_0_componentDefinitions:1",
+      "enabled": true,
+      "resourceId": "Health",
+      "maximum": 1000,
+      "startingValue": 1000
+    },
+    {
+      "type": "HitBox",
+      "componentId": "HitBox:f89199bc-7d5a-4f87-a21a-778feafe3bf7",
+      "enabled": true,
+      "visible": false,
+      "hiddenInGame": true
+    },
+    {
+      "type": "K9KVoxelWorld",
+      "componentId": "K9KVoxelWorld:8c866fce-ecb8-434f-bcab-6cc47235f8c5",
+      "enabled": true,
+      "voxelWorldAssetId": "VoxelWorld.Legacy.52a3b62e"
+    },
+    {
+      "type": "CommanderControl",
+      "componentId": "CommanderControl:6dbd687c-f905-4d6a-9e7f-729404665c64",
+      "enabled": true,
+      "autoOnAtStart": true,
+      "pilotRoleId": "Pilot.Agent01",
+      "allowPatrolTowerAB": true,
+      "allowRespondToBattleReports": true,
+      "allowBuildFormation": true,
+      "crewWaveIntervalSeconds": 120,
+      "formationBuildDecisionIntervalSeconds": 6,
+      "formationPurchaseBaseCost": 0,
+      "formationPurchaseCostIncrease": 0,
+      "formationSlots": [
+        {
+          "slotKey": "1A",
+          "anchorNodeId": "FormationAnchor1A"
+        },
+        {
+          "slotKey": "2A",
+          "anchorNodeId": "FormationAnchor2A"
+        },
+        {
+          "slotKey": "3A",
+          "anchorNodeId": "FormationAnchor3A"
+        },
+        {
+          "slotKey": "4A",
+          "anchorNodeId": "FormationAnchor4A"
+        },
+        {
+          "slotKey": "5A",
+          "anchorNodeId": "FormationAnchor5A"
+        },
+        {
+          "slotKey": "1B",
+          "anchorNodeId": "FormationAnchor1B"
+        },
+        {
+          "slotKey": "2B",
+          "anchorNodeId": "FormationAnchor2B"
+        },
+        {
+          "slotKey": "3B",
+          "anchorNodeId": "FormationAnchor3B"
+        },
+        {
+          "slotKey": "4B",
+          "anchorNodeId": "FormationAnchor4B"
+        },
+        {
+          "slotKey": "5B",
+          "anchorNodeId": "FormationAnchor5B"
+        },
+        {
+          "slotKey": "1C",
+          "anchorNodeId": "FormationAnchor1C"
+        },
+        {
+          "slotKey": "2C",
+          "anchorNodeId": "FormationAnchor2C"
+        },
+        {
+          "slotKey": "3C",
+          "anchorNodeId": "FormationAnchor3C"
+        },
+        {
+          "slotKey": "4C",
+          "anchorNodeId": "FormationAnchor4C"
+        },
+        {
+          "slotKey": "5C",
+          "anchorNodeId": "FormationAnchor5C"
+        }
+      ]
+    }
+  ],
+  "animationClips": [],
+  "notifierDefinitions": [],
+  "driverDefinitions": [],
+  "driverSourceVersion": 3,
+  "fragmentScript": null,
+  "rootPhysicalCollider": {
+    "visible": false,
+    "hiddenInGame": true,
+    "radius": 0.5,
+    "halfHeight": 0.5,
+    "offset": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "capsules": [],
+    "type": "Complex",
+    "convexHull": null
+  },
+  "blocksNavigationByDefault": false
+}

@@ -1,0 +1,2368 @@
+{
+  "assetId": "Fragment.Heavy_A",
+  "displayName": "Heavy Apex 1A",
+  "description": "Project Fragment assembly authored in Wings Assembler.",
+  "tags": [
+    "Fragment",
+    "Project"
+  ],
+  "behaviorSource": "Authored",
+  "behaviorProfiles": [
+    {
+      "profileId": "None",
+      "displayName": "None",
+      "componentDefinitions": []
+    },
+    {
+      "profileId": "Player",
+      "displayName": "Player",
+      "consumeMouse": true,
+      "hideMouse": true,
+      "inputBindings": [
+        {
+          "inputChannel": "Input1",
+          "positiveControls": [
+            "MouseLeft",
+            "Gamepad0.Button5"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "MouseLeft",
+            "Gamepad0.Button5"
+          ]
+        },
+        {
+          "inputChannel": "Input2",
+          "positiveControls": [
+            "KeyW",
+            "Gamepad0.RightStickY+"
+          ],
+          "negativeControls": [
+            "KeyS",
+            "Gamepad0.RightStickY-"
+          ],
+          "hardwareControls": [
+            "KeyW",
+            "Gamepad0.RightStickY+"
+          ]
+        },
+        {
+          "inputChannel": "Input3",
+          "positiveControls": [
+            "MouseX",
+            "Gamepad0.LeftStickX+"
+          ],
+          "negativeControls": [
+            "Gamepad0.LeftStickX-"
+          ],
+          "hardwareControls": [
+            "MouseX",
+            "Gamepad0.LeftStickX+"
+          ]
+        },
+        {
+          "inputChannel": "Input4",
+          "positiveControls": [
+            "MouseY",
+            "Gamepad0.LeftStickY-"
+          ],
+          "negativeControls": [
+            "Gamepad0.LeftStickY+"
+          ],
+          "hardwareControls": [
+            "MouseY",
+            "Gamepad0.LeftStickY-"
+          ]
+        },
+        {
+          "inputChannel": "Input5",
+          "positiveControls": [
+            "KeyD",
+            "Gamepad0.RightStickX-"
+          ],
+          "negativeControls": [
+            "KeyA",
+            "Gamepad0.RightStickX+"
+          ],
+          "hardwareControls": [
+            "KeyD",
+            "Gamepad0.RightStickX-"
+          ]
+        },
+        {
+          "inputChannel": "Input6",
+          "positiveControls": [
+            "KeyQ",
+            "Gamepad0.Button4"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "KeyQ",
+            "Gamepad0.Button4"
+          ]
+        },
+        {
+          "inputChannel": "Input7",
+          "positiveControls": [
+            "KeyE",
+            "Gamepad0.Button6"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "KeyE",
+            "Gamepad0.Button6"
+          ]
+        },
+        {
+          "inputChannel": "Input8",
+          "positiveControls": [
+            "KeyR",
+            "Gamepad0.Button7"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "KeyR",
+            "Gamepad0.Button7"
+          ]
+        },
+        {
+          "inputChannel": "Input9",
+          "positiveControls": [
+            "KeyF",
+            "Gamepad0.Button8"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "KeyF",
+            "Gamepad0.Button8"
+          ]
+        }
+      ],
+      "componentDefinitions": [
+        {
+          "type": "Targeting",
+          "componentId": "Legacy:behaviorProfiles_1_componentDefinitions:1",
+          "enabled": true,
+          "searchRadius": 9,
+          "requireEnemy": true,
+          "warningLineEnabled": false,
+          "warningLineTint": [
+            1,
+            0.08,
+            0.02,
+            0.9
+          ]
+        },
+        {
+          "type": "Agent",
+          "componentId": "Agent:PlayerSpatialAwareness",
+          "enabled": true,
+          "extensions": [
+            {
+              "type": "SpatialAwareness",
+              "enabled": true,
+              "range": 50,
+              "queryVolume": "RangeAabb",
+              "queryDetail": 8,
+              "refreshRateHz": 10,
+              "workLimit": 4096,
+              "resultLimit": 4096
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profileId": "AI",
+      "displayName": "AI",
+      "componentDefinitions": [
+        {
+          "type": "Targeting",
+          "componentId": "Legacy:behaviorProfiles_2_componentDefinitions:0",
+          "enabled": true,
+          "searchRadius": 30,
+          "requireEnemy": true,
+          "warningLineEnabled": false,
+          "warningLineTint": [
+            1,
+            0.08,
+            0.02,
+            0.9
+          ]
+        },
+        {
+          "type": "LanePush",
+          "componentId": "Legacy:behaviorProfiles_2_componentDefinitions:2",
+          "enabled": true,
+          "speed": 2.75,
+          "turnSpeed": 3,
+          "arriveDistance": 20,
+          "combatMovement": "Hold Range",
+          "orbitRadius": null,
+          "orbitDirection": "Clockwise",
+          "lockToPlane": false
+        },
+        {
+          "type": "AutoInput",
+          "componentId": "Legacy:behaviorProfiles_2_componentDefinitions:4",
+          "enabled": true,
+          "inputChannel": "Input1",
+          "dispatchScope": "Subtree",
+          "interval": 1,
+          "range": 30,
+          "autoUseSkills": true
+        }
+      ]
+    }
+  ],
+  "assemblyNodes": [
+    {
+      "nodeId": "Root",
+      "type": "Root",
+      "name": "Heavy Apex 1A",
+      "parentNodeId": null,
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "componentDefinitions": [
+        {
+          "type": "Resource",
+          "componentId": "Legacy:assemblyNodes_0_componentDefinitions:0",
+          "enabled": true,
+          "resourceId": "Health",
+          "maximum": 600,
+          "startingValue": 600
+        },
+        {
+          "type": "Resource",
+          "componentId": "Resource:heavy_a-shield-v1",
+          "enabled": true,
+          "resourceId": "Shield",
+          "maximum": 150,
+          "startingValue": 150
+        },
+        {
+          "type": "HitBox",
+          "componentId": "HitBox:811c6399-7d49-4a3a-bec6-ba88f25b14a6",
+          "enabled": true,
+          "visible": false,
+          "hiddenInGame": true
+        },
+        {
+          "type": "Acceleration",
+          "componentId": "Acceleration:ba0c595d-e920-4a15-856d-16c0e1bb0801",
+          "enabled": true,
+          "inputChannel": "Input2",
+          "deadZone": 0.12,
+          "accelerationRate": 9,
+          "decelerationRate": 9,
+          "minSpeed": 0,
+          "maxSpeed": 12,
+          "stopForReverse": false,
+          "stopForDrive": false
+        },
+        {
+          "type": "Yaw",
+          "componentId": "Yaw:5889095f-4467-4435-bd29-fde475440f57",
+          "enabled": true,
+          "inputChannel": "Input3",
+          "deadZone": 0.12,
+          "yawRate": 1.8
+        },
+        {
+          "type": "Pitch",
+          "componentId": "Pitch:c2e91923-88ed-4c3e-9dc2-7feb01d758d0",
+          "enabled": true,
+          "inputChannel": "Input4",
+          "deadZone": 0.12,
+          "pitchRate": 1.8
+        },
+        {
+          "type": "BarrelRoll",
+          "componentId": "BarrelRoll:820c2e07-b3c8-48d1-8d81-cdfe6e00edbb",
+          "enabled": true,
+          "inputChannel": "Input5",
+          "rollSensitivity": 1.5
+        },
+        {
+          "type": "Weapon",
+          "componentId": "Weapon:heavy-a-laser-01",
+          "enabled": true,
+          "name": "Laser 01",
+          "familyKey": "laser",
+          "memberKey": "01",
+          "damage": 20,
+          "range": 30,
+          "projectileSpeed": 60,
+          "homingEnabled": false,
+          "homingTurnRate": 90,
+          "cooldown": 1,
+          "inputChannel": "Input1",
+          "muzzleAnchorNodeId": "EmptyNode2",
+          "muzzleFlashParticleAssetId": null,
+          "projectileFragmentAssetId": null,
+          "crosshairPictureAssetId": null,
+          "crosshairBlend": "Alpha",
+          "crosshairColor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "Weapon",
+          "componentId": "Weapon:heavy-a-laser-02",
+          "enabled": true,
+          "name": "Laser 02",
+          "familyKey": "laser",
+          "memberKey": "02",
+          "damage": 20,
+          "range": 30,
+          "projectileSpeed": 60,
+          "homingEnabled": false,
+          "homingTurnRate": 90,
+          "cooldown": 1,
+          "inputChannel": "Input1",
+          "muzzleAnchorNodeId": "HardpointLaser02",
+          "muzzleFlashParticleAssetId": null,
+          "projectileFragmentAssetId": null,
+          "crosshairPictureAssetId": null,
+          "crosshairBlend": "Alpha",
+          "crosshairColor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "Weapon",
+          "componentId": "Weapon:heavy-a-laser-03",
+          "enabled": true,
+          "name": "Laser 03",
+          "familyKey": "laser",
+          "memberKey": "03",
+          "damage": 20,
+          "range": 30,
+          "projectileSpeed": 60,
+          "homingEnabled": false,
+          "homingTurnRate": 90,
+          "cooldown": 1,
+          "inputChannel": "Input1",
+          "muzzleAnchorNodeId": "HardpointLaser03",
+          "muzzleFlashParticleAssetId": null,
+          "projectileFragmentAssetId": null,
+          "crosshairPictureAssetId": null,
+          "crosshairBlend": "Alpha",
+          "crosshairColor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "Weapon",
+          "componentId": "Weapon:heavy-a-laser-04",
+          "enabled": true,
+          "name": "Laser 04",
+          "familyKey": "laser",
+          "memberKey": "04",
+          "damage": 20,
+          "range": 30,
+          "projectileSpeed": 60,
+          "homingEnabled": false,
+          "homingTurnRate": 90,
+          "cooldown": 1,
+          "inputChannel": "Input1",
+          "muzzleAnchorNodeId": "HardpointLaser04",
+          "muzzleFlashParticleAssetId": null,
+          "projectileFragmentAssetId": null,
+          "crosshairPictureAssetId": null,
+          "crosshairBlend": "Alpha",
+          "crosshairColor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "Weapon",
+          "componentId": "Weapon:heavy-a-rocket-01",
+          "enabled": true,
+          "name": "Rocket 01",
+          "familyKey": "rocket",
+          "memberKey": "01",
+          "damage": 40,
+          "range": 20,
+          "projectileSpeed": 15,
+          "homingEnabled": false,
+          "homingTurnRate": 90,
+          "cooldown": 2,
+          "inputChannel": "Input1",
+          "muzzleAnchorNodeId": "HardpointRocket01",
+          "muzzleFlashParticleAssetId": null,
+          "projectileFragmentAssetId": "Fragment.Missile_Apex_1A",
+          "crosshairPictureAssetId": null,
+          "crosshairBlend": "Alpha",
+          "crosshairColor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "Weapon",
+          "componentId": "Weapon:heavy-a-rocket-02",
+          "enabled": true,
+          "name": "Rocket 02",
+          "familyKey": "rocket",
+          "memberKey": "02",
+          "damage": 40,
+          "range": 20,
+          "projectileSpeed": 15,
+          "homingEnabled": false,
+          "homingTurnRate": 90,
+          "cooldown": 2,
+          "inputChannel": "Input1",
+          "muzzleAnchorNodeId": "HardpointRocket02",
+          "muzzleFlashParticleAssetId": null,
+          "projectileFragmentAssetId": "Fragment.Missile_Apex_1A",
+          "crosshairPictureAssetId": null,
+          "crosshairBlend": "Alpha",
+          "crosshairColor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "Skill",
+          "componentId": "Skill:heavy_a-slot-01",
+          "enabled": true,
+          "skillAssetId": "Skill.AegisField",
+          "inputChannel": "Input6",
+          "anchorNodeId": "HardpointSkill01",
+          "cooldownMultiplier": 1,
+          "cooldownOverride": 0,
+          "rangeOverride": 0
+        },
+        {
+          "type": "Skill",
+          "componentId": "Skill:heavy_a-slot-02",
+          "enabled": true,
+          "skillAssetId": "Skill.RepairBeam",
+          "inputChannel": "Input7",
+          "anchorNodeId": "HardpointSkill02",
+          "cooldownMultiplier": 1,
+          "cooldownOverride": 0,
+          "rangeOverride": 0
+        },
+        {
+          "type": "Resource",
+          "componentId": "Resource:heavy_a-energy-v1",
+          "enabled": true,
+          "resourceId": "Energy",
+          "maximum": 100,
+          "startingValue": 100
+        },
+        {
+          "type": "Resource",
+          "componentId": "Resource:heavy_a-stamina-v1",
+          "enabled": true,
+          "resourceId": "Stamina",
+          "maximum": 100,
+          "startingValue": 100
+        }
+      ]
+    },
+    {
+      "nodeId": "EmptyNode2",
+      "type": "Empty",
+      "name": "Laser Anchor 01",
+      "parentNodeId": "Root",
+      "localPosition": [
+        4.199999809265137,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "muzzle.center"
+    },
+    {
+      "nodeId": "MeshDataRoot1",
+      "type": "MeshDataRoot",
+      "name": "Heavy A Ship",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.heavy_a_ship",
+      "meshMaterialBindings": [
+        {
+          "meshId": "heavy_a_base",
+          "materialAssetId": "Material.M_Metal_Gray",
+          "smoothingGroupMask": 1
+        },
+        {
+          "meshId": "heavy_a_boltz",
+          "materialAssetId": "Material.M_metal_bronze",
+          "smoothingGroupMask": 0
+        },
+        {
+          "meshId": "heavy_a_color",
+          "materialAssetId": "Material.M_dynamic_color",
+          "smoothingGroupMask": 1
+        },
+        {
+          "meshId": "heavy_a_emissive",
+          "materialAssetId": "Material.M_dynamic_accent",
+          "smoothingGroupMask": 0
+        }
+      ],
+      "uvwProjection": {
+        "mode": "Box",
+        "center": [
+          1.4654000401496887,
+          0,
+          0.28074997663497925
+        ],
+        "scale": [
+          6.241400122642517,
+          8.721199989318848,
+          2.1450999975204468
+        ]
+      },
+      "automaticUVGeneration": false
+    },
+    {
+      "nodeId": "MeshNode2",
+      "type": "Mesh",
+      "name": "heavy_a_base",
+      "parentNodeId": "MeshDataRoot1",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.heavy_a_ship",
+      "meshId": "heavy_a_base",
+      "materialAssetId": "Material.M_Metal_Gray",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "MeshNode3",
+      "type": "Mesh",
+      "name": "heavy_a_boltz",
+      "parentNodeId": "MeshDataRoot1",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.heavy_a_ship",
+      "meshId": "heavy_a_boltz",
+      "materialAssetId": "Material.M_metal_bronze",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "MeshNode4",
+      "type": "Mesh",
+      "name": "heavy_a_color",
+      "parentNodeId": "MeshDataRoot1",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.heavy_a_ship",
+      "meshId": "heavy_a_color",
+      "materialAssetId": "Material.M_dynamic_color",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "MeshNode5",
+      "type": "Mesh",
+      "name": "heavy_a_emissive",
+      "parentNodeId": "MeshDataRoot1",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.heavy_a_ship",
+      "meshId": "heavy_a_emissive",
+      "materialAssetId": "Material.M_dynamic_accent",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "EmptyNode1",
+      "type": "Empty",
+      "name": "Anchor",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -1.1759508848190308,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        4,
+        5,
+        10
+      ]
+    },
+    {
+      "nodeId": "ParticleNode1",
+      "type": "Particle",
+      "name": "Particle Emitter",
+      "parentNodeId": "EmptyNode1",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "particleDefinition": {
+        "type": "ParticleEmitter",
+        "componentId": "ParticleEmitter:8772f51b-c36a-49d5-856a-ef3c08fbb7b9",
+        "enabled": true,
+        "particleAssetId": "Particle.Particle1785182623798",
+        "autoPlay": true
+      }
+    },
+    {
+      "nodeId": "CameraNode1",
+      "type": "Camera",
+      "name": "Player Camera",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -6.285999774932861,
+        0,
+        2.805000066757202
+      ],
+      "localRotation": [
+        0,
+        0.09155838837741258,
+        0,
+        0.9957997095388866
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "cameraFieldOfViewDegrees": 50,
+      "cameraSpringArm": {
+        "enabled": true,
+        "pivotOffset": [
+          0,
+          0,
+          2.589
+        ],
+        "lookOffset": [
+          3.698,
+          0,
+          2.219
+        ],
+        "minArmLength": 10.17,
+        "baseArmLength": 12.943,
+        "maxArmLength": 19.42,
+        "positionLag": 8,
+        "rotationLag": 4.5,
+        "lookLag": 9,
+        "zoomLag": 3.5,
+        "followShipUp": true
+      }
+    },
+    {
+      "nodeId": "SpatialNode1",
+      "type": "SpatialNode",
+      "name": "Spatial Node",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0,
+        0,
+        1.721640944480896
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "ownerProfileId": "AI",
+      "spatialComponents": [
+        {
+          "componentId": "WorldUI:069c82f7-9f4d-4939-93ae-ff92677c5e58",
+          "type": "WorldUI",
+          "data": {
+            "enabled": true,
+            "uiAssetId": "UI.UI1788447186068",
+            "physicalSize": [
+              10,
+              5
+            ],
+            "maxDistance": 50,
+            "depthTested": true,
+            "facingAxes": 4,
+            "presentationPivot": {
+              "enabled": false,
+              "localPosition": [
+                0,
+                0,
+                0
+              ],
+              "facingAxes": 0
+            },
+            "driverBindings": [
+              {
+                "slotId": "Background_1",
+                "source": {
+                  "scope": "Root",
+                  "componentId": "Legacy:assemblyNodes_0_componentDefinitions:0",
+                  "property": "Current"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "HardpointLaser02",
+      "type": "Empty",
+      "name": "Laser Anchor 02",
+      "parentNodeId": "Root",
+      "localPosition": [
+        3.200000047683716,
+        -0.8999999761581421,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.laser.02"
+    },
+    {
+      "nodeId": "HardpointLaser03",
+      "type": "Empty",
+      "name": "Laser Anchor 03",
+      "parentNodeId": "Root",
+      "localPosition": [
+        3.200000047683716,
+        0.8999999761581421,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.laser.03"
+    },
+    {
+      "nodeId": "HardpointLaser04",
+      "type": "Empty",
+      "name": "Laser Anchor 04",
+      "parentNodeId": "Root",
+      "localPosition": [
+        2.1500000953674316,
+        1.0800000429153442,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.laser.04"
+    },
+    {
+      "nodeId": "HardpointRocket01",
+      "type": "Empty",
+      "name": "Rocket Anchor 01",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0.9200000166893005,
+        -0.9200000166893005,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.rocket.01"
+    },
+    {
+      "nodeId": "HardpointRocket02",
+      "type": "Empty",
+      "name": "Rocket Anchor 02",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0.9200000166893005,
+        0.9200000166893005,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.rocket.02"
+    },
+    {
+      "nodeId": "HardpointSkill01",
+      "type": "Empty",
+      "name": "Skill Anchor 01",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -0.18000000715255737,
+        -0.3400000035762787,
+        0.10000000149011612
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.skill.01"
+    },
+    {
+      "nodeId": "HardpointSkill02",
+      "type": "Empty",
+      "name": "Skill Anchor 02",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -0.18000000715255737,
+        0.3400000035762787,
+        0.10000000149011612
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.skill.02"
+    },
+    {
+      "nodeId": "HardpointSpecialWeapon01",
+      "type": "Empty",
+      "name": "Special Weapon Anchor",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -1.4500000476837158,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.special.01"
+    }
+  ],
+  "componentDefinitions": [
+    {
+      "type": "Resource",
+      "componentId": "Legacy:assemblyNodes_0_componentDefinitions:0",
+      "enabled": true,
+      "resourceId": "Health",
+      "maximum": 600,
+      "startingValue": 600
+    },
+    {
+      "type": "Resource",
+      "componentId": "Resource:heavy_a-shield-v1",
+      "enabled": true,
+      "resourceId": "Shield",
+      "maximum": 150,
+      "startingValue": 150
+    },
+    {
+      "type": "HitBox",
+      "componentId": "HitBox:811c6399-7d49-4a3a-bec6-ba88f25b14a6",
+      "enabled": true,
+      "visible": false,
+      "hiddenInGame": true
+    },
+    {
+      "type": "Acceleration",
+      "componentId": "Acceleration:ba0c595d-e920-4a15-856d-16c0e1bb0801",
+      "enabled": true,
+      "inputChannel": "Input2",
+      "deadZone": 0.12,
+      "accelerationRate": 9,
+      "decelerationRate": 9,
+      "minSpeed": 0,
+      "maxSpeed": 12,
+      "stopForReverse": false,
+      "stopForDrive": false
+    },
+    {
+      "type": "Yaw",
+      "componentId": "Yaw:5889095f-4467-4435-bd29-fde475440f57",
+      "enabled": true,
+      "inputChannel": "Input3",
+      "deadZone": 0.12,
+      "yawRate": 1.8
+    },
+    {
+      "type": "Pitch",
+      "componentId": "Pitch:c2e91923-88ed-4c3e-9dc2-7feb01d758d0",
+      "enabled": true,
+      "inputChannel": "Input4",
+      "deadZone": 0.12,
+      "pitchRate": 1.8
+    },
+    {
+      "type": "BarrelRoll",
+      "componentId": "BarrelRoll:820c2e07-b3c8-48d1-8d81-cdfe6e00edbb",
+      "enabled": true,
+      "inputChannel": "Input5",
+      "rollSensitivity": 1.5
+    },
+    {
+      "type": "Weapon",
+      "componentId": "Weapon:heavy-a-laser-01",
+      "enabled": true,
+      "name": "Laser 01",
+      "familyKey": "laser",
+      "memberKey": "01",
+      "damage": 20,
+      "range": 30,
+      "projectileSpeed": 60,
+      "homingEnabled": false,
+      "homingTurnRate": 90,
+      "cooldown": 1,
+      "inputChannel": "Input1",
+      "muzzleAnchorNodeId": "EmptyNode2",
+      "muzzleFlashParticleAssetId": null,
+      "projectileFragmentAssetId": null,
+      "crosshairPictureAssetId": null,
+      "crosshairBlend": "Alpha",
+      "crosshairColor": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": "Weapon",
+      "componentId": "Weapon:heavy-a-laser-02",
+      "enabled": true,
+      "name": "Laser 02",
+      "familyKey": "laser",
+      "memberKey": "02",
+      "damage": 20,
+      "range": 30,
+      "projectileSpeed": 60,
+      "homingEnabled": false,
+      "homingTurnRate": 90,
+      "cooldown": 1,
+      "inputChannel": "Input1",
+      "muzzleAnchorNodeId": "HardpointLaser02",
+      "muzzleFlashParticleAssetId": null,
+      "projectileFragmentAssetId": null,
+      "crosshairPictureAssetId": null,
+      "crosshairBlend": "Alpha",
+      "crosshairColor": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": "Weapon",
+      "componentId": "Weapon:heavy-a-laser-03",
+      "enabled": true,
+      "name": "Laser 03",
+      "familyKey": "laser",
+      "memberKey": "03",
+      "damage": 20,
+      "range": 30,
+      "projectileSpeed": 60,
+      "homingEnabled": false,
+      "homingTurnRate": 90,
+      "cooldown": 1,
+      "inputChannel": "Input1",
+      "muzzleAnchorNodeId": "HardpointLaser03",
+      "muzzleFlashParticleAssetId": null,
+      "projectileFragmentAssetId": null,
+      "crosshairPictureAssetId": null,
+      "crosshairBlend": "Alpha",
+      "crosshairColor": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": "Weapon",
+      "componentId": "Weapon:heavy-a-laser-04",
+      "enabled": true,
+      "name": "Laser 04",
+      "familyKey": "laser",
+      "memberKey": "04",
+      "damage": 20,
+      "range": 30,
+      "projectileSpeed": 60,
+      "homingEnabled": false,
+      "homingTurnRate": 90,
+      "cooldown": 1,
+      "inputChannel": "Input1",
+      "muzzleAnchorNodeId": "HardpointLaser04",
+      "muzzleFlashParticleAssetId": null,
+      "projectileFragmentAssetId": null,
+      "crosshairPictureAssetId": null,
+      "crosshairBlend": "Alpha",
+      "crosshairColor": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": "Weapon",
+      "componentId": "Weapon:heavy-a-rocket-01",
+      "enabled": true,
+      "name": "Rocket 01",
+      "familyKey": "rocket",
+      "memberKey": "01",
+      "damage": 40,
+      "range": 20,
+      "projectileSpeed": 15,
+      "homingEnabled": false,
+      "homingTurnRate": 90,
+      "cooldown": 2,
+      "inputChannel": "Input1",
+      "muzzleAnchorNodeId": "HardpointRocket01",
+      "muzzleFlashParticleAssetId": null,
+      "projectileFragmentAssetId": "Fragment.Missile_Apex_1A",
+      "crosshairPictureAssetId": null,
+      "crosshairBlend": "Alpha",
+      "crosshairColor": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": "Weapon",
+      "componentId": "Weapon:heavy-a-rocket-02",
+      "enabled": true,
+      "name": "Rocket 02",
+      "familyKey": "rocket",
+      "memberKey": "02",
+      "damage": 40,
+      "range": 20,
+      "projectileSpeed": 15,
+      "homingEnabled": false,
+      "homingTurnRate": 90,
+      "cooldown": 2,
+      "inputChannel": "Input1",
+      "muzzleAnchorNodeId": "HardpointRocket02",
+      "muzzleFlashParticleAssetId": null,
+      "projectileFragmentAssetId": "Fragment.Missile_Apex_1A",
+      "crosshairPictureAssetId": null,
+      "crosshairBlend": "Alpha",
+      "crosshairColor": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": "Skill",
+      "componentId": "Skill:heavy_a-slot-01",
+      "enabled": true,
+      "skillAssetId": "Skill.AegisField",
+      "inputChannel": "Input6",
+      "anchorNodeId": "HardpointSkill01",
+      "cooldownMultiplier": 1,
+      "cooldownOverride": 0,
+      "rangeOverride": 0
+    },
+    {
+      "type": "Skill",
+      "componentId": "Skill:heavy_a-slot-02",
+      "enabled": true,
+      "skillAssetId": "Skill.RepairBeam",
+      "inputChannel": "Input7",
+      "anchorNodeId": "HardpointSkill02",
+      "cooldownMultiplier": 1,
+      "cooldownOverride": 0,
+      "rangeOverride": 0
+    },
+    {
+      "type": "Resource",
+      "componentId": "Resource:heavy_a-energy-v1",
+      "enabled": true,
+      "resourceId": "Energy",
+      "maximum": 100,
+      "startingValue": 100
+    },
+    {
+      "type": "Resource",
+      "componentId": "Resource:heavy_a-stamina-v1",
+      "enabled": true,
+      "resourceId": "Stamina",
+      "maximum": 100,
+      "startingValue": 100
+    }
+  ],
+  "animationClips": [],
+  "notifierDefinitions": [],
+  "driverDefinitions": [],
+  "driverSourceVersion": 3,
+  "fragmentScript": null,
+  "rootPhysicalCollider": {
+    "visible": false,
+    "hiddenInGame": true,
+    "radius": 2,
+    "halfHeight": 3,
+    "offset": [
+      1,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0.7071067690849304,
+      0,
+      0.7071067690849304
+    ],
+    "capsules": [
+      {
+        "radius": 1,
+        "halfHeight": 3,
+        "offset": [
+          1,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0.7071067690849304,
+          0,
+          0.7071067690849304
+        ]
+      },
+      {
+        "radius": 1,
+        "halfHeight": 4,
+        "offset": [
+          0.3,
+          0,
+          0
+        ],
+        "rotation": [
+          0.7071067690849304,
+          0,
+          0,
+          0.7071067690849304
+        ]
+      }
+    ],
+    "type": "Capsule",
+    "convexHull": {
+      "vertices": [
+        [
+          4.586100101470947,
+          0,
+          -0.33320000767707825
+        ],
+        [
+          4.436299800872803,
+          0,
+          -0.46149998903274536
+        ],
+        [
+          4.5680999755859375,
+          0,
+          -0.2946000099182129
+        ],
+        [
+          4.355999946594238,
+          0,
+          -0.06539999693632126
+        ],
+        [
+          -1.6553000211715698,
+          0,
+          0.7304999828338623
+        ],
+        [
+          -1.1642999649047852,
+          0,
+          1.1540000438690186
+        ],
+        [
+          -0.29760000109672546,
+          0,
+          1.3532999753952026
+        ],
+        [
+          -0.7712000012397766,
+          3.729599952697754,
+          -0.7918000221252441
+        ],
+        [
+          -0.7567999958992004,
+          3.8942999839782715,
+          -0.7475000023841858
+        ],
+        [
+          -0.7401000261306763,
+          4.0854997634887695,
+          -0.6366999745368958
+        ],
+        [
+          -0.7294999957084656,
+          4.206099987030029,
+          -0.5156999826431274
+        ],
+        [
+          -0.7199000120162964,
+          4.316500186920166,
+          -0.3237000107765198
+        ],
+        [
+          -0.7160000205039978,
+          4.360599994659424,
+          -0.15839999914169312
+        ],
+        [
+          -0.7160000205039978,
+          4.360599994659424,
+          0.0632999986410141
+        ],
+        [
+          -0.7199000120162964,
+          4.316500186920166,
+          0.22859999537467957
+        ],
+        [
+          -0.7294999957084656,
+          4.206099987030029,
+          0.4205999970436096
+        ],
+        [
+          -0.7401000261306763,
+          4.0854997634887695,
+          0.5415999889373779
+        ],
+        [
+          -0.7567999958992004,
+          3.8942999839782715,
+          0.652400016784668
+        ],
+        [
+          -0.7712000012397766,
+          3.729599952697754,
+          0.6966999769210815
+        ],
+        [
+          2.7829999923706055,
+          3.3605000972747803,
+          -0.07810000330209732
+        ],
+        [
+          2.7836999893188477,
+          3.3685998916625977,
+          -0.047600001096725464
+        ],
+        [
+          2.7829999923706055,
+          3.3605000972747803,
+          -0.017000000923871994
+        ],
+        [
+          2.7809998989105225,
+          3.338200092315674,
+          0.0052999998442828655
+        ],
+        [
+          -1.5219999551773071,
+          3.684000015258789,
+          -0.35440000891685486
+        ],
+        [
+          -1.5085999965667725,
+          3.836899995803833,
+          -0.3133000135421753
+        ],
+        [
+          -1.5219999551773071,
+          3.684000015258789,
+          0.25929999351501465
+        ],
+        [
+          -1.5085999965667725,
+          3.836899995803833,
+          0.21819999814033508
+        ],
+        [
+          -1.4988000392913818,
+          3.948699951171875,
+          0.10589999705553055
+        ],
+        [
+          -1.4952000379562378,
+          3.9897000789642334,
+          -0.047600001096725464
+        ],
+        [
+          -1.4988000392913818,
+          3.948699951171875,
+          -0.20100000500679016
+        ],
+        [
+          -1.5676000118255615,
+          3.8032000064849854,
+          -0.24629999697208405
+        ],
+        [
+          -1.5676000118255615,
+          3.8032000064849854,
+          0.15119999647140503
+        ],
+        [
+          -1.5576000213623047,
+          3.9175000190734863,
+          -0.047600001096725464
+        ],
+        [
+          -1.5602999925613403,
+          3.886899948120117,
+          -0.1623000055551529
+        ],
+        [
+          1.4987000226974487,
+          3.696899890899658,
+          -0.7475000023841858
+        ],
+        [
+          1.5260000228881836,
+          4.008699893951416,
+          -0.5156999826431274
+        ],
+        [
+          1.5154000520706177,
+          3.888200044631958,
+          -0.6366999745368958
+        ],
+        [
+          1.535599946975708,
+          4.119100093841553,
+          -0.3237000107765198
+        ],
+        [
+          1.535599946975708,
+          4.119100093841553,
+          0.22859999537467957
+        ],
+        [
+          1.5394999980926514,
+          4.163300037384033,
+          0.0632999986410141
+        ],
+        [
+          1.5154000520706177,
+          3.888200044631958,
+          0.5415999889373779
+        ],
+        [
+          1.5260000228881836,
+          4.008699893951416,
+          0.4205999970436096
+        ],
+        [
+          1.4987000226974487,
+          3.696899890899658,
+          0.652400016784668
+        ],
+        [
+          -1.6553000211715698,
+          -0.7706999778747559,
+          -0.4415000081062317
+        ],
+        [
+          -0.7712000012397766,
+          -3.729599952697754,
+          -0.7918000221252441
+        ],
+        [
+          -0.7567999958992004,
+          -3.8942999839782715,
+          -0.7475000023841858
+        ],
+        [
+          -0.7401000261306763,
+          -4.0854997634887695,
+          -0.6366999745368958
+        ],
+        [
+          -0.7199000120162964,
+          -4.316500186920166,
+          -0.3237000107765198
+        ],
+        [
+          -0.7160000205039978,
+          -4.360599994659424,
+          -0.15839999914169312
+        ],
+        [
+          -0.7160000205039978,
+          -4.360599994659424,
+          0.0632999986410141
+        ],
+        [
+          -0.7199000120162964,
+          -4.316500186920166,
+          0.22859999537467957
+        ],
+        [
+          -0.7294999957084656,
+          -4.206099987030029,
+          0.4205999970436096
+        ],
+        [
+          -0.7567999958992004,
+          -3.8942999839782715,
+          0.652400016784668
+        ],
+        [
+          2.7809998989105225,
+          -3.338200092315674,
+          0.0052999998442828655
+        ],
+        [
+          2.7829999923706055,
+          -3.3605000972747803,
+          -0.017000000923871994
+        ],
+        [
+          2.7836999893188477,
+          -3.3685998916625977,
+          -0.047600001096725464
+        ],
+        [
+          2.7829999923706055,
+          -3.3605000972747803,
+          -0.07810000330209732
+        ],
+        [
+          -1.5085999965667725,
+          -3.836899995803833,
+          -0.3133000135421753
+        ],
+        [
+          -1.5085999965667725,
+          -3.836899995803833,
+          0.21819999814033508
+        ],
+        [
+          -1.4988000392913818,
+          -3.948699951171875,
+          0.10589999705553055
+        ],
+        [
+          -1.4952000379562378,
+          -3.9897000789642334,
+          -0.047600001096725464
+        ],
+        [
+          -1.4988000392913818,
+          -3.948699951171875,
+          -0.20100000500679016
+        ],
+        [
+          -1.5676000118255615,
+          -3.8032000064849854,
+          -0.24629999697208405
+        ],
+        [
+          -1.5776000022888184,
+          -3.6888999938964844,
+          0.18199999630451202
+        ],
+        [
+          -1.5676000118255615,
+          -3.8032000064849854,
+          0.15119999647140503
+        ],
+        [
+          -1.5576000213623047,
+          -3.9175000190734863,
+          -0.047600001096725464
+        ],
+        [
+          -1.5602999925613403,
+          -3.886899948120117,
+          -0.1623000055551529
+        ],
+        [
+          1.4843000173568726,
+          -3.5322000980377197,
+          -0.7918000221252441
+        ],
+        [
+          1.5154000520706177,
+          -3.888200044631958,
+          -0.6366999745368958
+        ],
+        [
+          1.5260000228881836,
+          -4.008699893951416,
+          -0.5156999826431274
+        ],
+        [
+          1.535599946975708,
+          -4.119100093841553,
+          -0.3237000107765198
+        ],
+        [
+          1.5394999980926514,
+          -4.163300037384033,
+          -0.15839999914169312
+        ],
+        [
+          1.5394999980926514,
+          -4.163300037384033,
+          0.0632999986410141
+        ],
+        [
+          1.535599946975708,
+          -4.119100093841553,
+          0.22859999537467957
+        ],
+        [
+          1.5260000228881836,
+          -4.008699893951416,
+          0.4205999970436096
+        ],
+        [
+          1.5154000520706177,
+          -3.888200044631958,
+          0.5415999889373779
+        ],
+        [
+          1.3280999660491943,
+          -3.711899995803833,
+          0.652400016784668
+        ],
+        [
+          1.4987000226974487,
+          -3.696899890899658,
+          0.652400016784668
+        ]
+      ],
+      "indices": [
+        0,
+        1,
+        19,
+        1,
+        0,
+        56,
+        2,
+        0,
+        21,
+        0,
+        2,
+        54,
+        0,
+        19,
+        20,
+        0,
+        20,
+        21,
+        0,
+        54,
+        55,
+        0,
+        55,
+        56,
+        1,
+        34,
+        19,
+        1,
+        67,
+        34,
+        68,
+        1,
+        56,
+        68,
+        67,
+        1,
+        2,
+        22,
+        3,
+        2,
+        3,
+        53,
+        2,
+        21,
+        22,
+        2,
+        53,
+        54,
+        6,
+        3,
+        42,
+        77,
+        3,
+        6,
+        3,
+        22,
+        42,
+        53,
+        3,
+        77,
+        25,
+        4,
+        5,
+        58,
+        5,
+        4,
+        25,
+        31,
+        4,
+        31,
+        30,
+        4,
+        30,
+        43,
+        4,
+        43,
+        63,
+        4,
+        63,
+        58,
+        4,
+        5,
+        6,
+        18,
+        52,
+        6,
+        5,
+        18,
+        25,
+        5,
+        58,
+        52,
+        5,
+        6,
+        42,
+        18,
+        52,
+        76,
+        77,
+        52,
+        77,
+        6,
+        8,
+        7,
+        23,
+        8,
+        23,
+        24,
+        34,
+        7,
+        8,
+        8,
+        7,
+        23,
+        8,
+        23,
+        24,
+        7,
+        43,
+        23,
+        67,
+        7,
+        34,
+        44,
+        43,
+        7,
+        67,
+        44,
+        7,
+        9,
+        8,
+        24,
+        34,
+        8,
+        9,
+        34,
+        9,
+        36,
+        34,
+        8,
+        9,
+        34,
+        9,
+        36,
+        10,
+        9,
+        24,
+        10,
+        24,
+        29,
+        36,
+        9,
+        10,
+        36,
+        10,
+        35,
+        10,
+        29,
+        11,
+        35,
+        10,
+        11,
+        35,
+        11,
+        37,
+        10,
+        9,
+        24,
+        10,
+        24,
+        29,
+        36,
+        9,
+        10,
+        36,
+        10,
+        35,
+        11,
+        29,
+        28,
+        11,
+        28,
+        12,
+        37,
+        11,
+        12,
+        11,
+        29,
+        28,
+        11,
+        28,
+        12,
+        12,
+        28,
+        13,
+        12,
+        13,
+        39,
+        37,
+        12,
+        39,
+        13,
+        28,
+        27,
+        13,
+        27,
+        14,
+        39,
+        13,
+        14,
+        14,
+        27,
+        15,
+        38,
+        14,
+        15,
+        38,
+        15,
+        41,
+        13,
+        28,
+        27,
+        13,
+        27,
+        14,
+        39,
+        14,
+        38,
+        27,
+        26,
+        16,
+        27,
+        16,
+        15,
+        41,
+        15,
+        16,
+        41,
+        16,
+        40,
+        27,
+        26,
+        16,
+        27,
+        16,
+        15,
+        41,
+        15,
+        16,
+        41,
+        16,
+        40,
+        26,
+        17,
+        16,
+        40,
+        16,
+        17,
+        40,
+        17,
+        42,
+        26,
+        25,
+        18,
+        26,
+        18,
+        17,
+        18,
+        42,
+        17,
+        26,
+        25,
+        18,
+        26,
+        18,
+        17,
+        40,
+        16,
+        17,
+        40,
+        17,
+        42,
+        37,
+        20,
+        19,
+        34,
+        36,
+        19,
+        36,
+        35,
+        19,
+        35,
+        37,
+        19,
+        21,
+        20,
+        39,
+        37,
+        39,
+        20,
+        22,
+        21,
+        40,
+        21,
+        20,
+        39,
+        21,
+        39,
+        38,
+        21,
+        38,
+        41,
+        22,
+        21,
+        41,
+        22,
+        41,
+        40,
+        22,
+        40,
+        42,
+        24,
+        23,
+        30,
+        23,
+        43,
+        30,
+        24,
+        30,
+        33,
+        24,
+        33,
+        29,
+        24,
+        30,
+        33,
+        24,
+        33,
+        29,
+        31,
+        25,
+        26,
+        27,
+        31,
+        26,
+        28,
+        32,
+        27,
+        32,
+        31,
+        27,
+        29,
+        33,
+        32,
+        29,
+        32,
+        28,
+        29,
+        33,
+        32,
+        29,
+        32,
+        28,
+        29,
+        33,
+        32,
+        29,
+        32,
+        28,
+        33,
+        30,
+        31,
+        33,
+        31,
+        32,
+        33,
+        30,
+        31,
+        33,
+        31,
+        32,
+        33,
+        30,
+        31,
+        33,
+        31,
+        32,
+        44,
+        57,
+        43,
+        43,
+        57,
+        62,
+        43,
+        62,
+        63,
+        44,
+        45,
+        57,
+        45,
+        44,
+        67,
+        45,
+        46,
+        57,
+        45,
+        68,
+        46,
+        68,
+        45,
+        67,
+        46,
+        47,
+        61,
+        46,
+        69,
+        47,
+        46,
+        61,
+        57,
+        46,
+        68,
+        69,
+        61,
+        47,
+        48,
+        61,
+        48,
+        60,
+        47,
+        71,
+        48,
+        61,
+        47,
+        48,
+        61,
+        48,
+        60,
+        69,
+        70,
+        47,
+        47,
+        70,
+        71,
+        60,
+        48,
+        49,
+        48,
+        71,
+        72,
+        48,
+        72,
+        49,
+        60,
+        49,
+        50,
+        60,
+        50,
+        59,
+        49,
+        72,
+        50,
+        59,
+        50,
+        51,
+        50,
+        73,
+        74,
+        50,
+        74,
+        51,
+        60,
+        49,
+        50,
+        60,
+        50,
+        59,
+        72,
+        73,
+        50,
+        58,
+        51,
+        52,
+        51,
+        75,
+        52,
+        58,
+        59,
+        51,
+        51,
+        74,
+        75,
+        75,
+        77,
+        76,
+        75,
+        76,
+        52,
+        75,
+        77,
+        76,
+        75,
+        76,
+        52,
+        54,
+        53,
+        75,
+        53,
+        77,
+        75,
+        55,
+        54,
+        72,
+        55,
+        54,
+        73,
+        55,
+        73,
+        72,
+        54,
+        74,
+        73,
+        54,
+        53,
+        75,
+        54,
+        75,
+        74,
+        71,
+        56,
+        55,
+        71,
+        55,
+        72,
+        69,
+        68,
+        56,
+        70,
+        69,
+        56,
+        71,
+        70,
+        56,
+        71,
+        56,
+        55,
+        62,
+        57,
+        61,
+        62,
+        61,
+        66,
+        62,
+        57,
+        61,
+        62,
+        61,
+        66,
+        64,
+        59,
+        58,
+        63,
+        64,
+        58,
+        65,
+        60,
+        59,
+        65,
+        59,
+        64,
+        66,
+        61,
+        60,
+        66,
+        60,
+        65,
+        66,
+        61,
+        60,
+        66,
+        60,
+        65,
+        66,
+        61,
+        60,
+        66,
+        60,
+        65,
+        62,
+        66,
+        65,
+        62,
+        65,
+        64,
+        62,
+        64,
+        63,
+        62,
+        66,
+        65,
+        62,
+        65,
+        64,
+        62,
+        64,
+        63,
+        62,
+        66,
+        65,
+        62,
+        65,
+        64,
+        62,
+        64,
+        63,
+        62,
+        66,
+        65,
+        62,
+        65,
+        64,
+        62,
+        64,
+        63,
+        62,
+        66,
+        65,
+        62,
+        65,
+        64,
+        62,
+        64,
+        63,
+        75,
+        77,
+        76
+      ]
+    }
+  },
+  "blocksNavigationByDefault": false
+}

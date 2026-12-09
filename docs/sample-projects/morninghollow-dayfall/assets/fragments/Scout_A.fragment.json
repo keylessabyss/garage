@@ -1,0 +1,1299 @@
+{
+  "assetId": "Fragment.Scout_A",
+  "displayName": "Scout Apex 1A",
+  "description": "Project Fragment assembly authored in Wings Assembler.",
+  "tags": [
+    "Fragment",
+    "Project"
+  ],
+  "behaviorSource": "Authored",
+  "behaviorProfiles": [
+    {
+      "profileId": "None",
+      "displayName": "None",
+      "componentDefinitions": []
+    },
+    {
+      "profileId": "Player",
+      "displayName": "Player",
+      "consumeMouse": true,
+      "hideMouse": true,
+      "inputBindings": [
+        {
+          "inputChannel": "Input1",
+          "positiveControls": [
+            "MouseLeft",
+            "Gamepad0.Button5"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "MouseLeft",
+            "Gamepad0.Button5"
+          ]
+        },
+        {
+          "inputChannel": "Input2",
+          "positiveControls": [
+            "KeyW",
+            "Gamepad0.RightStickY+"
+          ],
+          "negativeControls": [
+            "KeyS",
+            "Gamepad0.RightStickY-"
+          ],
+          "hardwareControls": [
+            "KeyW",
+            "Gamepad0.RightStickY+"
+          ]
+        },
+        {
+          "inputChannel": "Input3",
+          "positiveControls": [
+            "MouseX",
+            "Gamepad0.LeftStickX+"
+          ],
+          "negativeControls": [
+            "Gamepad0.LeftStickX-"
+          ],
+          "hardwareControls": [
+            "MouseX",
+            "Gamepad0.LeftStickX+"
+          ]
+        },
+        {
+          "inputChannel": "Input4",
+          "positiveControls": [
+            "MouseY",
+            "Gamepad0.LeftStickY-"
+          ],
+          "negativeControls": [
+            "Gamepad0.LeftStickY+"
+          ],
+          "hardwareControls": [
+            "MouseY",
+            "Gamepad0.LeftStickY-"
+          ]
+        },
+        {
+          "inputChannel": "Input5",
+          "positiveControls": [
+            "KeyD",
+            "Gamepad0.RightStickX-"
+          ],
+          "negativeControls": [
+            "KeyA",
+            "Gamepad0.RightStickX+"
+          ],
+          "hardwareControls": [
+            "KeyD",
+            "Gamepad0.RightStickX-"
+          ]
+        },
+        {
+          "inputChannel": "Input6",
+          "positiveControls": [
+            "KeyQ",
+            "Gamepad0.Button4"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "KeyQ",
+            "Gamepad0.Button4"
+          ]
+        },
+        {
+          "inputChannel": "Input7",
+          "positiveControls": [
+            "KeyE",
+            "Gamepad0.Button6"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "KeyE",
+            "Gamepad0.Button6"
+          ]
+        },
+        {
+          "inputChannel": "Input8",
+          "positiveControls": [
+            "KeyR",
+            "Gamepad0.Button7"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "KeyR",
+            "Gamepad0.Button7"
+          ]
+        },
+        {
+          "inputChannel": "Input9",
+          "positiveControls": [
+            "KeyF",
+            "Gamepad0.Button8"
+          ],
+          "negativeControls": [],
+          "hardwareControls": [
+            "KeyF",
+            "Gamepad0.Button8"
+          ]
+        }
+      ],
+      "componentDefinitions": [
+        {
+          "type": "Targeting",
+          "componentId": "Legacy:behaviorProfiles_1_componentDefinitions:1",
+          "enabled": true,
+          "searchRadius": 7,
+          "requireEnemy": true,
+          "warningLineEnabled": false,
+          "warningLineTint": [
+            1,
+            0.08,
+            0.02,
+            0.9
+          ]
+        },
+        {
+          "type": "Agent",
+          "componentId": "Agent:PlayerSpatialAwareness",
+          "enabled": true,
+          "extensions": [
+            {
+              "type": "SpatialAwareness",
+              "enabled": true,
+              "range": 50,
+              "queryVolume": "RangeAabb",
+              "queryDetail": 8,
+              "refreshRateHz": 10,
+              "workLimit": 4096,
+              "resultLimit": 4096
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profileId": "AI",
+      "displayName": "AI",
+      "componentDefinitions": [
+        {
+          "type": "Targeting",
+          "componentId": "Legacy:behaviorProfiles_2_componentDefinitions:0",
+          "enabled": true,
+          "searchRadius": 10,
+          "requireEnemy": true,
+          "warningLineEnabled": false,
+          "warningLineTint": [
+            1,
+            0.08,
+            0.02,
+            0.9
+          ]
+        },
+        {
+          "type": "LanePush",
+          "componentId": "Legacy:behaviorProfiles_2_componentDefinitions:2",
+          "enabled": true,
+          "speed": 7,
+          "turnSpeed": 6,
+          "arriveDistance": 5,
+          "combatMovement": "Orbit Target",
+          "orbitRadius": null,
+          "orbitDirection": "Clockwise",
+          "lockToPlane": false
+        },
+        {
+          "type": "AutoInput",
+          "componentId": "Legacy:behaviorProfiles_2_componentDefinitions:4",
+          "enabled": true,
+          "inputChannel": "Input1",
+          "dispatchScope": "Subtree",
+          "interval": 0.3,
+          "range": 10,
+          "autoUseSkills": true
+        }
+      ]
+    }
+  ],
+  "assemblyNodes": [
+    {
+      "nodeId": "Root",
+      "type": "Root",
+      "name": "Scout Apex 1A",
+      "parentNodeId": null,
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "componentDefinitions": [
+        {
+          "type": "Resource",
+          "componentId": "Legacy:assemblyNodes_0_componentDefinitions:0",
+          "enabled": true,
+          "resourceId": "Health",
+          "maximum": 180,
+          "startingValue": 180
+        },
+        {
+          "type": "Resource",
+          "componentId": "Resource:scout_a-shield-v1",
+          "enabled": true,
+          "resourceId": "Shield",
+          "maximum": 45,
+          "startingValue": 45
+        },
+        {
+          "type": "HitBox",
+          "componentId": "HitBox:6d69a3da-5fb8-4663-b9c3-29d81f635ca9",
+          "enabled": true,
+          "visible": false,
+          "hiddenInGame": true
+        },
+        {
+          "type": "Acceleration",
+          "componentId": "Acceleration:1019f4f5-3d8c-4cdb-a01f-304cb0776cf5",
+          "enabled": true,
+          "inputChannel": "Input2",
+          "deadZone": 0.12,
+          "accelerationRate": 9,
+          "decelerationRate": 9,
+          "minSpeed": 0,
+          "maxSpeed": 30,
+          "stopForReverse": false,
+          "stopForDrive": false
+        },
+        {
+          "type": "Yaw",
+          "componentId": "Yaw:2aa4cf11-8c99-4244-ba2a-f797076c95fc",
+          "enabled": true,
+          "inputChannel": "Input3",
+          "deadZone": 0.12,
+          "yawRate": 3
+        },
+        {
+          "type": "Pitch",
+          "componentId": "Pitch:06d45048-97dd-488d-9d89-81a2e0cf3bb4",
+          "enabled": true,
+          "inputChannel": "Input4",
+          "deadZone": 0.12,
+          "pitchRate": 3
+        },
+        {
+          "type": "BarrelRoll",
+          "componentId": "BarrelRoll:9db0c926-23c1-4441-a839-8e820bda836a",
+          "enabled": true,
+          "inputChannel": "Input5",
+          "rollSensitivity": 1.5
+        },
+        {
+          "type": "Weapon",
+          "componentId": "Weapon:scout-a-laser-01",
+          "enabled": true,
+          "name": "Laser 01",
+          "familyKey": "laser",
+          "memberKey": "01",
+          "damage": 15,
+          "range": 10,
+          "projectileSpeed": 36,
+          "homingEnabled": false,
+          "homingTurnRate": 90,
+          "cooldown": 0.5,
+          "inputChannel": "Input1",
+          "muzzleAnchorNodeId": "EmptyNode2",
+          "muzzleFlashParticleAssetId": null,
+          "projectileFragmentAssetId": null,
+          "crosshairPictureAssetId": null,
+          "crosshairBlend": "Alpha",
+          "crosshairColor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "Weapon",
+          "componentId": "Weapon:scout-a-laser-02",
+          "enabled": true,
+          "name": "Laser 02",
+          "familyKey": "laser",
+          "memberKey": "02",
+          "damage": 15,
+          "range": 10,
+          "projectileSpeed": 36,
+          "homingEnabled": false,
+          "homingTurnRate": 90,
+          "cooldown": 0.5,
+          "inputChannel": "Input1",
+          "muzzleAnchorNodeId": "HardpointLaser02",
+          "muzzleFlashParticleAssetId": null,
+          "projectileFragmentAssetId": null,
+          "crosshairPictureAssetId": null,
+          "crosshairBlend": "Alpha",
+          "crosshairColor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "Weapon",
+          "componentId": "Weapon:scout-a-laser-03",
+          "enabled": true,
+          "name": "Laser 03",
+          "familyKey": "laser",
+          "memberKey": "03",
+          "damage": 15,
+          "range": 10,
+          "projectileSpeed": 36,
+          "homingEnabled": false,
+          "homingTurnRate": 90,
+          "cooldown": 0.5,
+          "inputChannel": "Input1",
+          "muzzleAnchorNodeId": "HardpointLaser03",
+          "muzzleFlashParticleAssetId": null,
+          "projectileFragmentAssetId": null,
+          "crosshairPictureAssetId": null,
+          "crosshairBlend": "Alpha",
+          "crosshairColor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "Skill",
+          "componentId": "Skill:scout_a-slot-01",
+          "enabled": true,
+          "skillAssetId": "Skill.TargetFracture",
+          "inputChannel": "Input6",
+          "anchorNodeId": "HardpointSkill01",
+          "cooldownMultiplier": 1,
+          "cooldownOverride": 0,
+          "rangeOverride": 0
+        },
+        {
+          "type": "Skill",
+          "componentId": "Skill:scout_a-slot-02",
+          "enabled": true,
+          "skillAssetId": "Skill.AegisField",
+          "inputChannel": "Input7",
+          "anchorNodeId": "HardpointSkill02",
+          "cooldownMultiplier": 1,
+          "cooldownOverride": 0,
+          "rangeOverride": 0
+        },
+        {
+          "type": "Skill",
+          "componentId": "Skill:scout_a-slot-03",
+          "enabled": true,
+          "skillAssetId": "Skill.RepairBeam",
+          "inputChannel": "Input8",
+          "anchorNodeId": "HardpointSkill03",
+          "cooldownMultiplier": 1,
+          "cooldownOverride": 0,
+          "rangeOverride": 0
+        },
+        {
+          "type": "Skill",
+          "componentId": "Skill:scout_a-slot-04",
+          "enabled": true,
+          "skillAssetId": null,
+          "inputChannel": "Input9",
+          "anchorNodeId": "HardpointSkill04",
+          "cooldownMultiplier": 1,
+          "cooldownOverride": 0,
+          "rangeOverride": 0
+        },
+        {
+          "type": "Resource",
+          "componentId": "Resource:scout_a-energy-v1",
+          "enabled": true,
+          "resourceId": "Energy",
+          "maximum": 100,
+          "startingValue": 100
+        },
+        {
+          "type": "Resource",
+          "componentId": "Resource:scout_a-stamina-v1",
+          "enabled": true,
+          "resourceId": "Stamina",
+          "maximum": 100,
+          "startingValue": 100
+        }
+      ]
+    },
+    {
+      "nodeId": "EmptyNode2",
+      "type": "Empty",
+      "name": "Laser Anchor 01",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0.6800000071525574,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "muzzle.center"
+    },
+    {
+      "nodeId": "MeshDataRoot1",
+      "type": "MeshDataRoot",
+      "name": "Scout A Ship",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.scout_a_ship",
+      "meshMaterialBindings": [
+        {
+          "meshId": "scout_a_base",
+          "materialAssetId": "Material.M_Metal_Gray",
+          "smoothingGroupMask": 0
+        },
+        {
+          "meshId": "scout_a_emissive",
+          "materialAssetId": "Material.M_dynamic_accent",
+          "smoothingGroupMask": 0
+        },
+        {
+          "meshId": "scout_a_color",
+          "materialAssetId": "Material.M_dynamic_color",
+          "smoothingGroupMask": 0
+        },
+        {
+          "meshId": "scout_a_boltz",
+          "materialAssetId": "Material.M_metal_bronze",
+          "smoothingGroupMask": 1
+        }
+      ],
+      "uvwProjection": null,
+      "automaticUVGeneration": false
+    },
+    {
+      "nodeId": "MeshNode5",
+      "type": "Mesh",
+      "name": "scout_a_base",
+      "parentNodeId": "MeshDataRoot1",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.scout_a_ship",
+      "meshId": "scout_a_base",
+      "materialAssetId": "Material.M_Metal_Gray",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "MeshNode6",
+      "type": "Mesh",
+      "name": "scout_a_emissive",
+      "parentNodeId": "MeshDataRoot1",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.scout_a_ship",
+      "meshId": "scout_a_emissive",
+      "materialAssetId": "Material.M_dynamic_accent",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "MeshNode7",
+      "type": "Mesh",
+      "name": "scout_a_color",
+      "parentNodeId": "MeshDataRoot1",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.scout_a_ship",
+      "meshId": "scout_a_color",
+      "materialAssetId": "Material.M_dynamic_color",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "MeshNode8",
+      "type": "Mesh",
+      "name": "scout_a_boltz",
+      "parentNodeId": "MeshDataRoot1",
+      "localPosition": [
+        0,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "meshAssetId": "Mesh.scout_a_ship",
+      "meshId": "scout_a_boltz",
+      "materialAssetId": "Material.M_metal_bronze",
+      "customDepthEnabled": true,
+      "customStencilValue": 1
+    },
+    {
+      "nodeId": "CameraNode1",
+      "type": "Camera",
+      "name": "Player Camera",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -1.9240000247955322,
+        0,
+        0.859000027179718
+      ],
+      "localRotation": [
+        0,
+        0.09155838837741258,
+        0,
+        0.9957997095388866
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "cameraFieldOfViewDegrees": 50,
+      "cameraSpringArm": {
+        "enabled": true,
+        "pivotOffset": [
+          0,
+          0,
+          0.793
+        ],
+        "lookOffset": [
+          1.132,
+          0,
+          0.679
+        ],
+        "minArmLength": 3.115,
+        "baseArmLength": 3.963,
+        "maxArmLength": 5.944,
+        "positionLag": 8,
+        "rotationLag": 4.5,
+        "lookLag": 9,
+        "zoomLag": 3.5,
+        "followShipUp": true
+      }
+    },
+    {
+      "nodeId": "SpatialNode1",
+      "type": "SpatialNode",
+      "name": "Spatial Node",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0,
+        0,
+        0.8190000057220459
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "ownerProfileId": "AI",
+      "spatialComponents": [
+        {
+          "componentId": "WorldUI:4b6a57dc-24af-49af-944c-e3d8589414a3",
+          "type": "WorldUI",
+          "data": {
+            "enabled": true,
+            "uiAssetId": "UI.UI1788447186068",
+            "physicalSize": [
+              10,
+              5
+            ],
+            "maxDistance": 50,
+            "depthTested": true,
+            "facingAxes": 4,
+            "presentationPivot": {
+              "enabled": false,
+              "localPosition": [
+                0,
+                0,
+                0
+              ],
+              "facingAxes": 0
+            },
+            "driverBindings": [
+              {
+                "slotId": "Background_1",
+                "source": {
+                  "scope": "Root",
+                  "componentId": "Legacy:assemblyNodes_0_componentDefinitions:0",
+                  "property": "Current"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nodeId": "HardpointLaser02",
+      "type": "Empty",
+      "name": "Laser Anchor 02",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0.3799999952316284,
+        -0.3400000035762787,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.laser.02"
+    },
+    {
+      "nodeId": "HardpointLaser03",
+      "type": "Empty",
+      "name": "Laser Anchor 03",
+      "parentNodeId": "Root",
+      "localPosition": [
+        0.3799999952316284,
+        0.3400000035762787,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.laser.03"
+    },
+    {
+      "nodeId": "HardpointSkill01",
+      "type": "Empty",
+      "name": "Skill Anchor 01",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -0.019999999552965164,
+        -0.1599999964237213,
+        0.07999999821186066
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.skill.01"
+    },
+    {
+      "nodeId": "HardpointSkill02",
+      "type": "Empty",
+      "name": "Skill Anchor 02",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -0.019999999552965164,
+        0.1599999964237213,
+        0.07999999821186066
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.skill.02"
+    },
+    {
+      "nodeId": "HardpointSkill03",
+      "type": "Empty",
+      "name": "Skill Anchor 03",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -0.3400000035762787,
+        -0.1599999964237213,
+        -0.07999999821186066
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.skill.03"
+    },
+    {
+      "nodeId": "HardpointSkill04",
+      "type": "Empty",
+      "name": "Skill Anchor 04",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -0.3400000035762787,
+        0.1599999964237213,
+        -0.07999999821186066
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.skill.04"
+    },
+    {
+      "nodeId": "HardpointSpecialWeapon01",
+      "type": "Empty",
+      "name": "Special Weapon Anchor",
+      "parentNodeId": "Root",
+      "localPosition": [
+        -0.6200000047683716,
+        0,
+        0
+      ],
+      "localRotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "localScale": [
+        1,
+        1,
+        1
+      ],
+      "referenceKey": "hardpoint.special.01"
+    }
+  ],
+  "componentDefinitions": [
+    {
+      "type": "Resource",
+      "componentId": "Legacy:assemblyNodes_0_componentDefinitions:0",
+      "enabled": true,
+      "resourceId": "Health",
+      "maximum": 180,
+      "startingValue": 180
+    },
+    {
+      "type": "Resource",
+      "componentId": "Resource:scout_a-shield-v1",
+      "enabled": true,
+      "resourceId": "Shield",
+      "maximum": 45,
+      "startingValue": 45
+    },
+    {
+      "type": "HitBox",
+      "componentId": "HitBox:6d69a3da-5fb8-4663-b9c3-29d81f635ca9",
+      "enabled": true,
+      "visible": false,
+      "hiddenInGame": true
+    },
+    {
+      "type": "Acceleration",
+      "componentId": "Acceleration:1019f4f5-3d8c-4cdb-a01f-304cb0776cf5",
+      "enabled": true,
+      "inputChannel": "Input2",
+      "deadZone": 0.12,
+      "accelerationRate": 9,
+      "decelerationRate": 9,
+      "minSpeed": 0,
+      "maxSpeed": 30,
+      "stopForReverse": false,
+      "stopForDrive": false
+    },
+    {
+      "type": "Yaw",
+      "componentId": "Yaw:2aa4cf11-8c99-4244-ba2a-f797076c95fc",
+      "enabled": true,
+      "inputChannel": "Input3",
+      "deadZone": 0.12,
+      "yawRate": 3
+    },
+    {
+      "type": "Pitch",
+      "componentId": "Pitch:06d45048-97dd-488d-9d89-81a2e0cf3bb4",
+      "enabled": true,
+      "inputChannel": "Input4",
+      "deadZone": 0.12,
+      "pitchRate": 3
+    },
+    {
+      "type": "BarrelRoll",
+      "componentId": "BarrelRoll:9db0c926-23c1-4441-a839-8e820bda836a",
+      "enabled": true,
+      "inputChannel": "Input5",
+      "rollSensitivity": 1.5
+    },
+    {
+      "type": "Weapon",
+      "componentId": "Weapon:scout-a-laser-01",
+      "enabled": true,
+      "name": "Laser 01",
+      "familyKey": "laser",
+      "memberKey": "01",
+      "damage": 15,
+      "range": 10,
+      "projectileSpeed": 36,
+      "homingEnabled": false,
+      "homingTurnRate": 90,
+      "cooldown": 0.5,
+      "inputChannel": "Input1",
+      "muzzleAnchorNodeId": "EmptyNode2",
+      "muzzleFlashParticleAssetId": null,
+      "projectileFragmentAssetId": null,
+      "crosshairPictureAssetId": null,
+      "crosshairBlend": "Alpha",
+      "crosshairColor": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": "Weapon",
+      "componentId": "Weapon:scout-a-laser-02",
+      "enabled": true,
+      "name": "Laser 02",
+      "familyKey": "laser",
+      "memberKey": "02",
+      "damage": 15,
+      "range": 10,
+      "projectileSpeed": 36,
+      "homingEnabled": false,
+      "homingTurnRate": 90,
+      "cooldown": 0.5,
+      "inputChannel": "Input1",
+      "muzzleAnchorNodeId": "HardpointLaser02",
+      "muzzleFlashParticleAssetId": null,
+      "projectileFragmentAssetId": null,
+      "crosshairPictureAssetId": null,
+      "crosshairBlend": "Alpha",
+      "crosshairColor": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": "Weapon",
+      "componentId": "Weapon:scout-a-laser-03",
+      "enabled": true,
+      "name": "Laser 03",
+      "familyKey": "laser",
+      "memberKey": "03",
+      "damage": 15,
+      "range": 10,
+      "projectileSpeed": 36,
+      "homingEnabled": false,
+      "homingTurnRate": 90,
+      "cooldown": 0.5,
+      "inputChannel": "Input1",
+      "muzzleAnchorNodeId": "HardpointLaser03",
+      "muzzleFlashParticleAssetId": null,
+      "projectileFragmentAssetId": null,
+      "crosshairPictureAssetId": null,
+      "crosshairBlend": "Alpha",
+      "crosshairColor": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "type": "Skill",
+      "componentId": "Skill:scout_a-slot-01",
+      "enabled": true,
+      "skillAssetId": "Skill.TargetFracture",
+      "inputChannel": "Input6",
+      "anchorNodeId": "HardpointSkill01",
+      "cooldownMultiplier": 1,
+      "cooldownOverride": 0,
+      "rangeOverride": 0
+    },
+    {
+      "type": "Skill",
+      "componentId": "Skill:scout_a-slot-02",
+      "enabled": true,
+      "skillAssetId": "Skill.AegisField",
+      "inputChannel": "Input7",
+      "anchorNodeId": "HardpointSkill02",
+      "cooldownMultiplier": 1,
+      "cooldownOverride": 0,
+      "rangeOverride": 0
+    },
+    {
+      "type": "Skill",
+      "componentId": "Skill:scout_a-slot-03",
+      "enabled": true,
+      "skillAssetId": "Skill.RepairBeam",
+      "inputChannel": "Input8",
+      "anchorNodeId": "HardpointSkill03",
+      "cooldownMultiplier": 1,
+      "cooldownOverride": 0,
+      "rangeOverride": 0
+    },
+    {
+      "type": "Skill",
+      "componentId": "Skill:scout_a-slot-04",
+      "enabled": true,
+      "skillAssetId": null,
+      "inputChannel": "Input9",
+      "anchorNodeId": "HardpointSkill04",
+      "cooldownMultiplier": 1,
+      "cooldownOverride": 0,
+      "rangeOverride": 0
+    },
+    {
+      "type": "Resource",
+      "componentId": "Resource:scout_a-energy-v1",
+      "enabled": true,
+      "resourceId": "Energy",
+      "maximum": 100,
+      "startingValue": 100
+    },
+    {
+      "type": "Resource",
+      "componentId": "Resource:scout_a-stamina-v1",
+      "enabled": true,
+      "resourceId": "Stamina",
+      "maximum": 100,
+      "startingValue": 100
+    }
+  ],
+  "animationClips": [],
+  "notifierDefinitions": [],
+  "driverDefinitions": [],
+  "driverSourceVersion": 3,
+  "fragmentScript": null,
+  "rootPhysicalCollider": {
+    "visible": false,
+    "hiddenInGame": true,
+    "radius": 0.5,
+    "halfHeight": 0.8,
+    "offset": [
+      0.2,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0.7071067690849304,
+      0,
+      0.7071067690849304
+    ],
+    "capsules": [],
+    "type": "Capsule",
+    "convexHull": {
+      "vertices": [
+        [
+          0.10100000351667404,
+          1.3305000066757202,
+          0.026900000870227814
+        ],
+        [
+          -0.022299999371170998,
+          1.2343000173568726,
+          0.026900000870227814
+        ],
+        [
+          0.11079999804496765,
+          1.3691999912261963,
+          0.002400000113993883
+        ],
+        [
+          -0.05139999836683273,
+          1.2424999475479126,
+          0.002400000113993883
+        ],
+        [
+          -0.022299999371170998,
+          1.2343000173568726,
+          -0.02199999988079071
+        ],
+        [
+          0.10100000351667404,
+          1.3305000066757202,
+          -0.02199999988079071
+        ],
+        [
+          0.10100000351667404,
+          -1.3305000066757202,
+          0.026900000870227814
+        ],
+        [
+          0.11079999804496765,
+          -1.3691999912261963,
+          0.002400000113993883
+        ],
+        [
+          -0.05139999836683273,
+          -1.2424999475479126,
+          0.002400000113993883
+        ],
+        [
+          0.10100000351667404,
+          -1.3305000066757202,
+          -0.02199999988079071
+        ],
+        [
+          -0.022299999371170998,
+          -1.2343000173568726,
+          -0.02199999988079071
+        ],
+        [
+          0.8561999797821045,
+          -0.027000000700354576,
+          0.00930000003427267
+        ],
+        [
+          0.8561999797821045,
+          0.03610000014305115,
+          0.00930000003427267
+        ],
+        [
+          0.5164999961853027,
+          0,
+          0.07190000265836716
+        ],
+        [
+          -0.41179999709129333,
+          0.33649998903274536,
+          0.002400000113993883
+        ],
+        [
+          -0.41179999709129333,
+          -0.33649998903274536,
+          0.002400000113993883
+        ],
+        [
+          0.006899999920278788,
+          1.2259999513626099,
+          0.0340999998152256
+        ],
+        [
+          0.09120000153779984,
+          1.2919000387191772,
+          -0.02930000051856041
+        ]
+      ],
+      "indices": [
+        2,
+        1,
+        0,
+        1,
+        16,
+        0,
+        12,
+        2,
+        0,
+        13,
+        12,
+        0,
+        13,
+        0,
+        16,
+        2,
+        3,
+        1,
+        3,
+        14,
+        1,
+        14,
+        16,
+        1,
+        4,
+        3,
+        2,
+        5,
+        4,
+        2,
+        5,
+        2,
+        12,
+        4,
+        14,
+        3,
+        4,
+        5,
+        17,
+        14,
+        4,
+        17,
+        12,
+        17,
+        5,
+        8,
+        7,
+        6,
+        7,
+        11,
+        6,
+        8,
+        6,
+        15,
+        6,
+        11,
+        13,
+        6,
+        13,
+        15,
+        10,
+        7,
+        8,
+        10,
+        9,
+        7,
+        9,
+        11,
+        7,
+        10,
+        8,
+        15,
+        9,
+        10,
+        17,
+        11,
+        9,
+        17,
+        10,
+        15,
+        17,
+        13,
+        11,
+        12,
+        12,
+        11,
+        17,
+        15,
+        13,
+        16,
+        14,
+        15,
+        16,
+        15,
+        14,
+        17
+      ]
+    }
+  },
+  "blocksNavigationByDefault": false
+}

@@ -1,0 +1,29 @@
+{
+  "format": "AbyssalMaterial",
+  "formatVersion": 1,
+  "assetId": "Material.M_dynamic_accent",
+  "displayName": "Team Emissive",
+  "description": "",
+  "tags": [
+    "Material"
+  ],
+  "materialType": "ReflectionLit",
+  "channelRole": "TeamEmissive",
+  "reflectionLit": {
+    "baseColor": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "emissiveColor": [
+      0,
+      0,
+      0
+    ],
+    "emissiveIntensity": 5,
+    "metallic": 0,
+    "roughness": 0,
+    "opacity": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "format": "AbyssalMesh",
+  "formatVersion": 1,
+  "assetId": "Mesh.scout_a_boltz",
+  "displayName": "Scout A Boltz",
+  "description": "Project imported OBJ mesh.",
+  "tags": [
+    "Project",
+    "Imported",
+    "OBJ",
+    "Mesh"
+  ],
+  "sourceType": "OBJ",
+  "sourcePath": "assets/meshes/scout_a_boltz.obj",
+  "importOptions": {
+    "flipV": false
+  },
+  "meshDataRootManifest": {
+    "parts": [
+      {
+        "meshId": "scout_a_boltz",
+        "displayName": "scout_a_boltz",
+        "objectName": "scout_a_boltz",
+        "groupName": "scout_a_boltz",
+        "materialName": "04___Default",
+        "smoothingGroup": "2"
+      }
+    ]
+  }
+}

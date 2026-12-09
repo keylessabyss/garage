@@ -1,0 +1,37 @@
+{
+  "format": "AbyssalWingsInstrument",
+  "formatVersion": 1,
+  "assetId": "Instrument.Retro.1Up",
+  "displayName": "1-Up",
+  "description": "Project retro instrument for Morninghollow Dayfall.",
+  "tags": [
+    "Instrument",
+    "Retro"
+  ],
+  "version": "1",
+  "author": "Morninghollow Dayfall",
+  "parameters": {
+    "oscillator": "Sine",
+    "frequency": 142.24270273066577,
+    "volume": 0.688,
+    "attack": 0.0015848931924611136,
+    "decay": 0.09102981779915217,
+    "sustain": 0.376,
+    "release": 0.0032374575428176433,
+    "dutyCycle": 0.25,
+    "oscillators": [
+      {
+        "name": "",
+        "oscillator": "Sine",
+        "frequency": 142.24270273066577,
+        "mixPercent": 27.500000000000004,
+        "dutyCycle": 0.25,
+        "noiseCutoffHz": 1000,
+        "sweepEnabled": true,
+        "sweepReturnEnabled": false,
+        "sweepEndHz": 1489.463947811978,
+        "sweepCycleSeconds": 0.12941958414499863
+      }
+    ]
+  }
+}

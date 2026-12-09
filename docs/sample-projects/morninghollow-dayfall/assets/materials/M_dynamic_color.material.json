@@ -1,0 +1,40 @@
+{
+  "format": "AbyssalMaterial",
+  "formatVersion": 3,
+  "assetId": "Material.M_dynamic_color",
+  "displayName": "Team Color",
+  "description": "",
+  "tags": [
+    "Material"
+  ],
+  "materialType": "ReflectionLit",
+  "channelRole": "TeamColor",
+  "reflectionLit": {
+    "baseColor": [
+      0.03189603307301153,
+      0.005605391624202723,
+      0.1559264637078274,
+      1
+    ],
+    "emissiveColor": [
+      0,
+      0,
+      0
+    ],
+    "emissiveIntensity": 0,
+    "metallic": 0,
+    "roughness": 1,
+    "opacity": 1,
+    "baseColorPictureAssetId": "Picture.metal_2",
+    "baseColorPictureBlendMode": "Overlay",
+    "baseColorPictureStrength": 0.8,
+    "baseColorPictureUseAlphaMask": false,
+    "textureMappingMode": "LocalTriplanar",
+    "localTriplanarTileSize": 80,
+    "localTriplanarOffset": [
+      0,
+      0,
+      0
+    ]
+  }
+}

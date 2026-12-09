@@ -1,0 +1,12 @@
+{
+  "format": "AbyssalContentBrowserLayout",
+  "formatVersion": 1,
+  "folders": [
+    {
+      "id": "Content/Materials/hqfloor-gray",
+      "displayName": "HqFloor Gray",
+      "parentId": "Content/Materials"
+    }
+  ],
+  "assetFolders": {}
+}

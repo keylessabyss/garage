@@ -1,0 +1,30 @@
+{
+  "format": "AbyssalMesh",
+  "formatVersion": 1,
+  "assetId": "Mesh.scout_a_color",
+  "displayName": "Scout A Color",
+  "description": "Project imported OBJ mesh.",
+  "tags": [
+    "Project",
+    "Imported",
+    "OBJ",
+    "Mesh"
+  ],
+  "sourceType": "OBJ",
+  "sourcePath": "assets/meshes/scout_a_color.obj",
+  "importOptions": {
+    "flipV": false
+  },
+  "meshDataRootManifest": {
+    "parts": [
+      {
+        "meshId": "scout_a_color",
+        "displayName": "scout_a_color",
+        "objectName": "scout_a_color",
+        "groupName": "scout_a_color",
+        "materialName": "02___Default",
+        "smoothingGroup": "4"
+      }
+    ]
+  }
+}

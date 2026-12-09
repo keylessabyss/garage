@@ -1,0 +1,9 @@
+{
+  "format": "AbyssalExperimentalGamePackage",
+  "formatVersion": 1,
+  "projectId": "Project.Morninghollow",
+  "title": "Morninghollow: Dayfall",
+  "mode": "dayfall-runtime-preview",
+  "entry": "runtime-preview/index.html",
+  "experimental": true
+}

@@ -1,0 +1,153 @@
+{
+  "format": "AbyssalBundledProject",
+  "formatVersion": 1,
+  "projectManifest": "abyssal.project.json",
+  "meshes": [
+    "assets/meshes/heavy_a_ship.mesh.json",
+    "assets/meshes/hqwall_a_building.mesh.json",
+    "assets/meshes/missile_a_rocket.mesh.json",
+    "assets/meshes/scout_a_base.mesh.json",
+    "assets/meshes/scout_a_boltz.mesh.json",
+    "assets/meshes/scout_a_color.mesh.json",
+    "assets/meshes/scout_a_emissive.mesh.json",
+    "assets/meshes/scout_a_ship.mesh.json",
+    "assets/meshes/standard_a_ship.mesh.json",
+    "assets/meshes/stargate_a_building.mesh.json",
+    "assets/meshes/tower_a_building.mesh.json",
+    "assets/meshes/towerArm_a_building.mesh.json",
+    "assets/meshes/turret_a_building.mesh.json"
+  ],
+  "materials": [
+    "assets/materials/hqWall_gray.material.json",
+    "assets/materials/M_dynamic_accent.material.json",
+    "assets/materials/M_dynamic_color.material.json",
+    "assets/materials/M_metal_bronze.material.json",
+    "assets/materials/M_Metal_Gray.material.json",
+    "assets/materials/NewMaterial.material.json"
+  ],
+  "fragments": [
+    "assets/fragments/Heavy_A.fragment.json",
+    "assets/fragments/HQwall_A.fragment.json",
+    "assets/fragments/Missile_Apex_1A.fragment.json",
+    "assets/fragments/Scout_A.fragment.json",
+    "assets/fragments/Standard_A.fragment.json",
+    "assets/fragments/Stargate_A.fragment.json",
+    "assets/fragments/TowerTurret_A.fragment.json"
+  ],
+  "scenes": [
+    "assets/scenes/Main.scene.json"
+  ],
+  "wingScripts": [
+    "assets/wingscripts/Morninghollow.Prologue.wingscript.json"
+  ],
+  "wingsWorlds": [
+    "assets/wingsworlds/MorninghollowPrologue.wingsworld.json"
+  ],
+  "instruments": [
+    "assets/instruments/Ambience.ComputerLoop.wngins",
+    "assets/instruments/Ambience.PowerCore.wngins",
+    "assets/instruments/Ambience.Rain.wngins",
+    "assets/instruments/Ambience.SpaceHum.wngins",
+    "assets/instruments/Ambience.Wind.wngins",
+    "assets/instruments/Ambient/Ambience.Alarm.wngins",
+    "assets/instruments/Engines.EngineBoost.wngins",
+    "assets/instruments/Engines.EngineIdle.wngins",
+    "assets/instruments/Engines.EngineShutdown.wngins",
+    "assets/instruments/Engines.ThrusterBurst.wngins",
+    "assets/instruments/Engines.WarpCharge.wngins",
+    "assets/instruments/Player/Retro.1Up.wngins",
+    "assets/instruments/Retro.Coin.wngins",
+    "assets/instruments/Retro.Jump.wngins",
+    "assets/instruments/Retro.PowerDown.wngins",
+    "assets/instruments/Retro.PowerUp.wngins",
+    "assets/instruments/Retro.Teleport.wngins",
+    "assets/instruments/Simple.Kick.wngins",
+    "assets/instruments/Simple.NoiseHiHat.wngins",
+    "assets/instruments/Simple.NoiseSnare.wngins",
+    "assets/instruments/Simple.PulseLead.wngins",
+    "assets/instruments/Simple.SawPad.wngins",
+    "assets/instruments/Simple.SquareLead.wngins",
+    "assets/instruments/Simple.Tom.wngins",
+    "assets/instruments/Simple.TriangleBass.wngins",
+    "assets/instruments/UI.ButtonClick.wngins",
+    "assets/instruments/UI.ButtonHover.wngins",
+    "assets/instruments/UI.Cancel.wngins",
+    "assets/instruments/UI.Error.wngins",
+    "assets/instruments/UI.Notification.wngins",
+    "assets/instruments/UI.Success.wngins",
+    "assets/instruments/UI/UI.Accept.wngins",
+    "assets/instruments/Weapons.ChargeShot.wngins",
+    "assets/instruments/Weapons.ExplosionLarge.wngins",
+    "assets/instruments/Weapons.ExplosionSmall.wngins",
+    "assets/instruments/Weapons.HeavyLaser.wngins",
+    "assets/instruments/Weapons.MissileLaunch.wngins",
+    "assets/instruments/Weapons.PulseCannon.wngins",
+    "assets/instruments/Weapons.Railgun.wngins",
+    "assets/instruments/Weapons.Ricochet.wngins",
+    "assets/instruments/Weapons.ShieldHit.wngins",
+    "assets/instruments/Weapons/Weapons.PlasmaShot.wngins"
+  ],
+  "audioTracks": [
+    "assets/tracks/Track1785858162715.wngtrk"
+  ],
+  "audioCues": [
+    "assets/cues/Cue1785917775128.wngcue"
+  ],
+  "particles": [
+    "assets/particles/Particle1785182623798.wngprt",
+    "assets/particles/Particle1786719688924.wngprt",
+    "assets/particles/Particle1793200171669.wngprt"
+  ],
+  "ui": [
+    "assets/ui/UI1786069767206.wngui",
+    "assets/ui/UI1787034818343.wngui",
+    "assets/ui/UI1788447186068.wngui",
+    "assets/ui/UI1789123456789.wngui",
+    "assets/ui/UI1790000000001.wngui"
+  ],
+  "ink": [
+    "assets/ink/Ink1786571688207.wngink"
+  ],
+  "pictures": [
+    "assets/pictures/crosshair.wngpic",
+    "assets/pictures/KA_logo.wngpic",
+    "assets/pictures/mainHUD.wngpic",
+    "assets/pictures/metal_1.wngpic",
+    "assets/pictures/metal_2.wngpic",
+    "assets/pictures/metal_3.wngpic",
+    "assets/pictures/metal_4.wngpic",
+    "assets/pictures/MH_celestial_1.wngpic",
+    "assets/pictures/MH_celestial_2.wngpic",
+    "assets/pictures/MH_celestial_3.wngpic",
+    "assets/pictures/MH_distantCelestial.wngpic",
+    "assets/pictures/MH_planet_1.wngpic",
+    "assets/pictures/MH_planet_2.wngpic",
+    "assets/pictures/MH_planet_3.wngpic",
+    "assets/pictures/MorningHollowPanorama.wngpic",
+    "assets/pictures/t_muzzleFlash.wngpic",
+    "assets/pictures/whiteNoise.wngpic"
+  ],
+  "staticVoxelWorlds": [
+    {
+      "assetId": "VoxelWorld.Legacy.52a3b62e",
+      "displayName": "Main Dayfall",
+      "depth": 8,
+      "representation": "Compact",
+      "integrityChecksum": "fb8e7f66",
+      "worldCubeSize": 750,
+      "topologyFormat": "AbyssalPeriodicWorldTopology",
+      "topologyFormatVersion": 2,
+      "path": "assets/world-voxel-maps/VoxelWorld.Legacy.52a3b62e.static-voxel-world.json"
+    }
+  ],
+  "globalWorldCapture": "settings/global-world-capture.json",
+  "worldTopologySettings": {
+    "format": "AbyssalPeriodicWorldTopology",
+    "formatVersion": 2,
+    "enabled": true,
+    "arenaCubeSize": 250,
+    "wrappedWorldArenaScalePercent": 300,
+    "maximumSubdivisionDepth": 16
+  },
+  "defaultSceneAssetId": "Scene.Main"
+}

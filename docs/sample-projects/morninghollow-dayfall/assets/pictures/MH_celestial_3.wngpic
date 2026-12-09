@@ -1,0 +1,24 @@
+{
+  "format": "AbyssalWingsPicture",
+  "formatVersion": 2,
+  "assetId": "Picture.MH_celestial_3",
+  "displayName": "MH Celestial 3",
+  "description": "Project imported PNG picture.",
+  "tags": [
+    "Picture",
+    "Project",
+    "Imported",
+    "PNG"
+  ],
+  "width": 512,
+  "height": 512,
+  "sourceKind": "ImportedPng",
+  "sourceFileName": "MH_celestial_3.png",
+  "optimization": {
+    "mode": "OpaqueAdditive",
+    "payloadFileName": "MH_celestial_3.optimized.webp",
+    "sourceSha256": "ef563b56ec43edd29e65b42fc881b9247396075f04b446cdc04c2671158617ad",
+    "sourceByteLength": 273369,
+    "optimizedByteLength": 25644
+  }
+}

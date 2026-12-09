@@ -1,0 +1,40 @@
+{
+  "format": "AbyssalMaterial",
+  "formatVersion": 3,
+  "assetId": "Material.M_Metal_Gray",
+  "displayName": "Metallic Gray",
+  "description": "",
+  "tags": [
+    "Material"
+  ],
+  "materialType": "ReflectionLit",
+  "channelRole": "Fixed",
+  "reflectionLit": {
+    "baseColor": [
+      0.20507873639031693,
+      0.20507873639031693,
+      0.20507873639031693,
+      1
+    ],
+    "emissiveColor": [
+      0,
+      0,
+      0
+    ],
+    "emissiveIntensity": 0,
+    "metallic": 0.9,
+    "roughness": 0.3,
+    "opacity": 1,
+    "baseColorPictureAssetId": "Picture.metal_3",
+    "baseColorPictureBlendMode": "AlphaBlend",
+    "baseColorPictureStrength": 0.3,
+    "baseColorPictureUseAlphaMask": true,
+    "textureMappingMode": "LocalTriplanar",
+    "localTriplanarTileSize": 100,
+    "localTriplanarOffset": [
+      0,
+      0,
+      0
+    ]
+  }
+}

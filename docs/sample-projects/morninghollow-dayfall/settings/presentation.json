@@ -1,0 +1,34 @@
+{
+  "format": "AbyssalProjectPresentationSettings",
+  "formatVersion": 6,
+  "gameplay": {
+    "landscape": {
+      "width": 1920,
+      "height": 1080
+    },
+    "portrait": {
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "ui": {
+    "landscape": {
+      "width": 1920,
+      "height": 1080
+    },
+    "portrait": {
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "defaultPresentation": "Auto",
+  "hostFitMode": "Stretch",
+  "particlePresentation": {
+    "fullQualityAtPixels": 1,
+    "fadeOutAtPixels": 0.5,
+    "suspendWhenSmallerThanPixels": 0.25,
+    "resumeWhenAtLeastPixels": 0.5,
+    "preserveContinuousRate": 20,
+    "softContinuousCeiling": 500
+  }
+}

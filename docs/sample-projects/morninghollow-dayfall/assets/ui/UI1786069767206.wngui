@@ -1,0 +1,417 @@
+{
+  "format": "AbyssalWingsUI",
+  "formatVersion": 21,
+  "assetId": "UI.UI1786069767206",
+  "displayName": "Start HUD",
+  "description": "Start Screen",
+  "tags": [
+    "UI",
+    "Project"
+  ],
+  "canvas": {
+    "nodeId": "Canvas",
+    "displayName": "Canvas",
+    "width": 1920,
+    "height": 1080
+  },
+  "nodes": [
+    {
+      "nodeId": "VirtualJoystick_1",
+      "type": "VirtualJoystick",
+      "parentNodeId": "Canvas",
+      "displayName": "VirtualJoystick 1",
+      "localX": 130,
+      "localY": -125,
+      "width": 150,
+      "height": 150,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Center",
+      "anchor": "BottomLeft",
+      "inputProfile": "Mobile",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "role": "LeftStick",
+      "deadzone": 0.12,
+      "baseColor": [
+        0.1,
+        0.14,
+        0.16,
+        0.42
+      ],
+      "knobColor": [
+        0.68,
+        0.84,
+        0.9,
+        0.42
+      ]
+    },
+    {
+      "nodeId": "VirtualJoystick_2",
+      "type": "VirtualJoystick",
+      "parentNodeId": "Canvas",
+      "displayName": "VirtualJoystick 2",
+      "localX": -130,
+      "localY": -125,
+      "width": 150,
+      "height": 150,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Center",
+      "anchor": "BottomRight",
+      "inputProfile": "Mobile",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "role": "RightStick",
+      "deadzone": 0.12,
+      "baseColor": [
+        0.1,
+        0.14,
+        0.16,
+        0.42
+      ],
+      "knobColor": [
+        0.68,
+        0.84,
+        0.9,
+        0.42
+      ]
+    },
+    {
+      "nodeId": "Overlay_1",
+      "type": "Overlay",
+      "parentNodeId": "Canvas",
+      "displayName": "Overlay 1",
+      "localX": -452.6946107784431,
+      "localY": 71.1377245508982,
+      "width": 120,
+      "height": 360,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Center",
+      "anchor": "None",
+      "inputProfile": "None",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "outlineEnabled": false,
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outlineThickness": 1,
+      "selectorEnabled": true,
+      "selectorDefaultOverlayNodeId": "Overlay_StartAction",
+      "selectorStartUnfocused": false,
+      "selectorNavigationEnabled": true,
+      "selectorInputBindings": [
+        {
+          "action": "UI.Up",
+          "controls": [
+            "ArrowUp",
+            "Gamepad0.Button12"
+          ]
+        },
+        {
+          "action": "UI.Down",
+          "controls": [
+            "ArrowDown",
+            "Gamepad0.Button13"
+          ]
+        },
+        {
+          "action": "UI.Left",
+          "controls": [
+            "ArrowLeft",
+            "Gamepad0.Button14"
+          ]
+        },
+        {
+          "action": "UI.Right",
+          "controls": [
+            "ArrowRight",
+            "Gamepad0.Button15"
+          ]
+        },
+        {
+          "action": "UI.Accept",
+          "controls": [
+            "Enter",
+            "Gamepad0.Button0"
+          ]
+        },
+        {
+          "action": "UI.Back",
+          "controls": [
+            "Backspace",
+            "Gamepad0.Button1"
+          ]
+        }
+      ],
+      "tooltipBehavior": false
+    },
+    {
+      "nodeId": "Overlay_StartAction",
+      "type": "Overlay",
+      "parentNodeId": "Overlay_1",
+      "displayName": "Start Action",
+      "localX": 0,
+      "localY": 0,
+      "width": 360,
+      "height": 360,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Fill",
+      "verticalAlignment": "Fill",
+      "anchor": "None",
+      "inputProfile": "None",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "outlineEnabled": false,
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outlineThickness": 1,
+      "selectorEnabled": false,
+      "selectorStartUnfocused": false,
+      "selectorNavigationEnabled": true,
+      "selectorInputBindings": [],
+      "tooltipBehavior": false
+    },
+    {
+      "nodeId": "VerticalBox_1",
+      "type": "VerticalBox",
+      "parentNodeId": "Overlay_StartAction",
+      "displayName": "Vertical Box 1",
+      "localX": 0,
+      "localY": 0,
+      "width": 120,
+      "height": 360,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Left",
+      "verticalAlignment": "Top",
+      "anchor": "None",
+      "inputProfile": "None",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "spacing": 20
+    },
+    {
+      "nodeId": "Button_1",
+      "type": "Button",
+      "parentNodeId": "VerticalBox_1",
+      "displayName": "ButtonStart",
+      "localX": 0,
+      "localY": 0,
+      "width": 100,
+      "height": 64,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Top",
+      "anchor": "None",
+      "inputProfile": "None",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "text": "Start",
+      "description": "Choose which side you want to fight for.",
+      "backgroundColor": [
+        0.12,
+        0.31,
+        0.43,
+        1
+      ],
+      "textColor": [
+        0.95,
+        0.98,
+        1,
+        1
+      ],
+      "enabled": true,
+      "inputChannel": "None",
+      "onClickSource": "OnClick()\n{\n    ShowUI(\"Choose Your Side\");\n    Destroy(Self.UI);\n}"
+    },
+    {
+      "nodeId": "Button_2",
+      "type": "Button",
+      "parentNodeId": "VerticalBox_1",
+      "displayName": "Button 2",
+      "localX": 0,
+      "localY": 0,
+      "width": 100,
+      "height": 64,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Top",
+      "anchor": "None",
+      "inputProfile": "None",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "text": "Lobby",
+      "description": "Create or find a local lobby.",
+      "backgroundColor": [
+        0.12,
+        0.31,
+        0.43,
+        1
+      ],
+      "textColor": [
+        0.95,
+        0.98,
+        1,
+        1
+      ],
+      "enabled": true,
+      "inputChannel": "None",
+      "onClickSource": "OnClick()\n{\n    OpenLobby();\n}"
+    },
+    {
+      "nodeId": "Button_3",
+      "type": "Button",
+      "parentNodeId": "VerticalBox_1",
+      "displayName": "Button 3",
+      "localX": 0,
+      "localY": 0,
+      "width": 100,
+      "height": 64,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Top",
+      "anchor": "None",
+      "inputProfile": "None",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "text": "Settings",
+      "description": "Open game options and choose your graphics renderer.",
+      "backgroundColor": [
+        0.12,
+        0.31,
+        0.43,
+        1
+      ],
+      "textColor": [
+        0.95,
+        0.98,
+        1,
+        1
+      ],
+      "enabled": true,
+      "inputChannel": "None",
+      "onClickSource": "OnClick()\n{\n    ShowUI(\"Graphics Settings\");\n}"
+    },
+    {
+      "nodeId": "Overlay_2",
+      "type": "Overlay",
+      "parentNodeId": "Overlay_1",
+      "displayName": "Overlay 3",
+      "localX": 398.8023952095808,
+      "localY": 0,
+      "width": 640,
+      "height": 360,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Center",
+      "anchor": "None",
+      "inputProfile": "None",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "outlineEnabled": false,
+      "outlineColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "outlineThickness": 1,
+      "selectorEnabled": false,
+      "selectorStartUnfocused": false,
+      "selectorNavigationEnabled": true,
+      "selectorInputBindings": [],
+      "tooltipBehavior": false
+    },
+    {
+      "nodeId": "Text_1",
+      "type": "Text",
+      "parentNodeId": "Overlay_2",
+      "displayName": "Text 1",
+      "localX": 0,
+      "localY": 0,
+      "width": 600,
+      "height": 100,
+      "pivotX": 0.5,
+      "pivotY": 0.5,
+      "visible": true,
+      "locked": false,
+      "horizontalAlignment": "Center",
+      "verticalAlignment": "Center",
+      "anchor": "None",
+      "inputProfile": "None",
+      "leftMargin": 0,
+      "topMargin": 0,
+      "rightMargin": 0,
+      "bottomMargin": 0,
+      "text": "Text",
+      "driver": {
+        "source": "Selector.FocusedButton.Description",
+        "target": "TextValue",
+        "format": "{value}"
+      },
+      "color": [
+        0.95,
+        0.98,
+        1,
+        1
+      ],
+      "fontSize": 28,
+      "textHorizontalAlignment": "Center",
+      "textVerticalAlignment": "Center"
+    }
+  ]
+}
